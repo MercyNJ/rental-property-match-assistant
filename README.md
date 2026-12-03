@@ -4,7 +4,7 @@ House hunting in Nairobi usually means scrolling through dozens of listings that
 
 Behind the ranking is a Random Forest classifier I trained to estimate how suitable a property is for a particular renter.
 
-**Live demo:** https://nairobi-rental-match.streamlit.app/
+**Live App:** https://nairobi-rental-match.streamlit.app/
 
 ## Key Features
 
