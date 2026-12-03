@@ -2,7 +2,9 @@
 
 House hunting in Nairobi usually means scrolling through dozens of listings that are over budget, in the wrong area or too small. I built this app to shorten that process. You enter where you live, where you'd like to rent, your budget and what you need in a home, and it returns a ranked shortlist of properties with a short explanation of why each one fits.
 
-Behind the ranking is a Random Forest classifier I trained to estimate how suitable a property is for a particular renter. The app is not deployed yet; it runs locally.
+Behind the ranking is a Random Forest classifier I trained to estimate how suitable a property is for a particular renter.
+
+**Live demo:** https://nairobi-rental-match.streamlit.app/
 
 ## Key Features
 
@@ -23,7 +25,7 @@ Behind the ranking is a Random Forest classifier I trained to estimate how suita
 | Interface | Streamlit |
 | Testing | pytest |
 
-Everything runs locally. There are no databases, paid services or API keys.
+It needs no databases, paid services or API keys, and it is hosted on Streamlit Community Cloud.
 
 ## Dataset
 
