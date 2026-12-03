@@ -6,6 +6,8 @@ Behind the ranking is a Random Forest classifier I trained to estimate how suita
 
 **Live App:** https://nairobi-rental-match.streamlit.app/
 
+**Demo Video:** https://youtu.be/lwRMvhp24ak
+
 ## Key Features
 
 - Search by current location, preferred area, property type, minimum bedrooms and bathrooms, maximum rent in KSh and furnishing. Everything except your current location and budget can be left as "Any".
