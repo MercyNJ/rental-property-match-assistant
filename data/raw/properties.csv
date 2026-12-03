@@ -1,0 +1,1501 @@
+property_id,user_location,property_location,property_type,bedrooms,bathrooms,price_kes,furnished,suitable,max_budget_kes,preferred_location,preferred_property_type,min_bedrooms,min_bathrooms,furnished_preference
+1,Kileleshwa,Kileleshwa,Apartment,3,3,103000,No,Yes,120000,Kileleshwa,Apartment,1,1,No
+1,Ruaka,Kileleshwa,Apartment,3,3,103000,No,No,20000,Ruaka,Any,1,1,Any
+2,Donholm,South C,Apartment,3,3,65000,No,No,80000,South C,Apartment,3,0,Any
+3,Kitengela,South C,Maisonette,4,5,110000,No,No,20000,Syokimau,Any,2,0,Any
+3,Westlands,South C,Maisonette,4,5,110000,No,Yes,315000,Any,Apartment,4,3,Any
+5,Lang'ata,Karen,Apartment,4,4,185000,No,No,180000,Karen,Maisonette,4,4,Any
+6,Kitengela,Donholm,Apartment,0,1,12000,No,Yes,15000,Any,Apartment,0,0,No
+6,Donholm,Donholm,Apartment,0,1,12000,No,Yes,30000,Donholm,Apartment,0,0,Any
+8,Kasarani,Donholm,Apartment,2,1,30000,No,Yes,30000,Donholm,Any,2,0,Any
+8,Roysambu,Donholm,Apartment,2,1,30000,No,No,20000,Donholm,Any,2,0,Any
+8,Kilimani,Donholm,Apartment,2,1,30000,No,No,105000,Donholm,Any,2,2,Any
+10,Kitengela,Embakasi,Apartment,1,1,16500,No,No,15000,Embakasi,Apartment,1,0,Any
+11,Roysambu,Thika Road,Apartment,3,2,39000,No,Yes,55000,Any,Apartment,3,0,No
+11,Donholm,Thika Road,Apartment,3,2,39000,No,Yes,60000,Any,Any,2,0,Any
+13,Westlands,Embakasi,Apartment,2,2,25000,No,Yes,100000,Any,Any,1,1,Any
+14,Kilimani,Lavington,Townhouse,3,2,248000,No,No,80000,Lavington,Any,1,0,Any
+15,Syokimau,Lavington,Maisonette,5,4,474000,Yes,No,80000,Any,Bungalow,4,0,No
+15,Lang'ata,Lavington,Maisonette,5,4,474000,Yes,No,135000,Lavington,Any,3,3,Any
+15,Ngong Road,Lavington,Maisonette,5,4,474000,Yes,No,40000,Lavington,Any,0,0,Any
+17,Ruiru,Ruaka,Apartment,1,1,32000,Yes,No,60000,Any,Any,4,0,Any
+18,South C,Donholm,Apartment,1,1,19500,No,No,35000,Lang'ata,Any,0,1,No
+18,Roysambu,Donholm,Apartment,1,1,19500,No,No,20000,Donholm,Any,0,1,No
+19,Kilimani,Lang'ata,Maisonette,3,3,99000,No,No,45000,Any,Apartment,0,1,Any
+20,Donholm,Parklands,Apartment,0,1,31000,No,Yes,30000,Parklands,Any,0,0,Any
+20,Parklands,Parklands,Apartment,0,1,31000,No,No,30000,Parklands,Apartment,0,0,Any
+20,Parklands,Parklands,Apartment,0,1,31000,No,No,30000,Parklands,Any,0,1,Any
+20,Thika Road,Parklands,Apartment,0,1,31000,No,Yes,40000,Any,Apartment,0,1,Any
+20,Kilimani,Parklands,Apartment,0,1,31000,No,No,55000,Kilimani,Any,0,0,Any
+20,Syokimau,Parklands,Apartment,0,1,31000,No,No,30000,Any,Any,0,0,No
+22,Ruaka,Ruaka,Apartment,1,1,32000,Yes,Yes,45000,Any,Apartment,1,1,Any
+23,Ruaka,Lang'ata,Apartment,1,1,37000,No,No,35000,Any,Maisonette,0,1,Any
+23,Donholm,Lang'ata,Apartment,1,1,37000,No,No,30000,Any,Any,3,3,No
+24,South B,South C,Apartment,3,2,75000,No,No,70000,South C,Bungalow,2,2,Any
+24,Lavington,South C,Apartment,3,2,75000,No,Yes,80000,South C,Any,0,0,No
+25,Kasarani,Kasarani,Apartment,2,2,33000,No,Yes,40000,Any,Any,2,0,Any
+25,South C,Kasarani,Apartment,2,2,33000,No,No,125000,Kasarani,Apartment,3,2,Any
+26,Ruaka,Donholm,Apartment,1,1,22000,No,Yes,30000,Any,Any,1,0,Any
+27,Parklands,Kilimani,Apartment,1,1,53000,No,No,55000,Kilimani,Any,4,3,No
+30,Roysambu,Embakasi,Apartment,2,2,23000,No,Yes,30000,Any,Any,2,0,Any
+30,Embakasi,Embakasi,Apartment,2,2,23000,No,Yes,35000,Embakasi,Any,2,1,No
+32,Rongai,South C,Apartment,2,1,50000,No,No,50000,Any,Maisonette,2,1,Yes
+33,Lavington,Westlands,Apartment,3,2,138000,No,No,150000,Any,Maisonette,3,2,Any
+33,Westlands,Westlands,Apartment,3,2,138000,No,Yes,220000,Westlands,Apartment,3,2,Any
+33,Ruiru,Westlands,Apartment,3,2,138000,No,No,25000,Any,Apartment,2,2,Any
+33,Ngong Road,Westlands,Apartment,3,2,138000,No,No,130000,Westlands,Apartment,3,0,Any
+33,Lavington,Westlands,Apartment,3,2,138000,No,Yes,195000,Westlands,Any,3,2,No
+33,Ruaka,Westlands,Apartment,3,2,138000,No,No,35000,Westlands,Bungalow,1,1,Any
+33,Lavington,Westlands,Apartment,3,2,138000,No,No,330000,Westlands,Any,3,3,Any
+34,Ruaka,Westlands,Apartment,2,2,122000,No,No,25000,Westlands,Bungalow,0,1,Any
+34,Kilimani,Westlands,Apartment,2,2,122000,No,No,105000,Westlands,Any,4,4,Any
+34,Donholm,Westlands,Apartment,2,2,122000,No,No,25000,Any,Maisonette,2,0,Any
+35,Parklands,Roysambu,Apartment,4,4,54000,No,Yes,90000,Any,Any,2,1,Any
+39,South B,Roysambu,Maisonette,3,2,50000,No,Yes,50000,Any,Any,1,1,Any
+39,Ruiru,Roysambu,Maisonette,3,2,50000,No,No,55000,Any,Any,3,3,Any
+39,Lavington,Roysambu,Maisonette,3,2,50000,No,Yes,170000,Any,Apartment,1,1,No
+41,South B,Rongai,Maisonette,5,5,72000,No,No,40000,South B,Apartment,0,1,Any
+42,Rongai,Karen,Apartment,2,1,129000,Yes,No,15000,Any,Apartment,2,1,Any
+42,Kileleshwa,Karen,Apartment,2,1,129000,Yes,No,180000,Any,Maisonette,2,1,No
+43,Kitengela,Syokimau,Maisonette,3,4,54000,No,No,20000,Syokimau,Any,3,0,No
+45,Syokimau,Kitengela,Apartment,2,1,19500,No,No,30000,Kitengela,Apartment,2,0,No
+46,Thika Road,Kitengela,Apartment,2,2,17500,No,No,40000,Kitengela,Any,2,0,Yes
+47,Lang'ata,Lang'ata,Apartment,4,3,97000,No,No,115000,Lang'ata,Townhouse,4,0,Any
+47,Lang'ata,Lang'ata,Apartment,4,3,97000,No,Yes,100000,Lang'ata,Any,4,3,No
+47,Thika Road,Lang'ata,Apartment,4,3,97000,No,Yes,35000,Any,Apartment,2,1,Any
+47,Karen,Lang'ata,Apartment,4,3,97000,No,No,90000,Any,Apartment,0,0,Any
+49,Lavington,Ruaka,Apartment,1,1,23000,No,No,270000,Any,Apartment,4,4,Yes
+50,Thika Road,Thika Road,Apartment,2,1,37000,No,Yes,20000,Thika Road,Any,1,1,No
+50,Lavington,Thika Road,Apartment,2,1,37000,No,No,60000,Any,Any,2,1,Any
+50,Syokimau,Thika Road,Apartment,2,1,37000,No,No,45000,Thika Road,Any,2,0,Yes
+50,Thika Road,Thika Road,Apartment,2,1,37000,No,No,40000,Any,Maisonette,2,1,No
+51,Syokimau,Embakasi,Apartment,3,2,31000,No,Yes,45000,Embakasi,Any,3,0,No
+51,Embakasi,Embakasi,Apartment,3,2,31000,No,Yes,35000,Any,Any,3,0,Any
+51,Ruaka,Embakasi,Apartment,3,2,31000,No,No,30000,Any,Any,0,0,Any
+52,Lavington,South B,Apartment,3,3,76000,Yes,Yes,275000,Any,Any,2,0,Any
+52,Donholm,South B,Apartment,3,3,76000,Yes,No,15000,South B,Maisonette,1,0,Any
+52,Donholm,South B,Apartment,3,3,76000,Yes,No,110000,Embakasi,Any,3,3,Any
+53,Kitengela,Westlands,Apartment,3,2,228000,Yes,No,35000,Westlands,Any,2,1,No
+54,Thika Road,Kasarani,Apartment,1,1,17500,No,Yes,20000,Kasarani,Any,1,0,Any
+55,South B,South C,Apartment,1,1,45000,Yes,No,20000,South C,Apartment,2,0,Any
+55,South B,South C,Apartment,1,1,45000,Yes,No,45000,South C,Apartment,2,2,Yes
+55,Donholm,South C,Apartment,1,1,45000,Yes,No,25000,Any,Maisonette,0,1,Any
+55,South C,South C,Apartment,1,1,45000,Yes,No,60000,South C,Apartment,1,1,No
+56,Kasarani,Kilimani,Apartment,2,2,85000,No,No,25000,Any,Townhouse,2,0,Any
+56,Embakasi,Kilimani,Apartment,2,2,85000,No,No,35000,Kilimani,Any,3,0,Any
+59,Donholm,Ruiru,Apartment,3,2,26000,No,No,35000,Any,Any,3,2,Any
+60,Ngong Road,Kileleshwa,Apartment,3,2,135000,No,No,35000,Kileleshwa,Any,2,0,Any
+60,Lavington,Kileleshwa,Apartment,3,2,135000,No,No,135000,Any,Any,0,1,Any
+60,Rongai,Kileleshwa,Apartment,3,2,135000,No,No,25000,Any,Apartment,2,0,Yes
+61,South C,Kitengela,Maisonette,4,3,50000,No,No,30000,Kitengela,Apartment,2,0,Any
+61,Syokimau,Kitengela,Maisonette,4,3,50000,No,No,30000,Kitengela,Bungalow,0,1,Yes
+61,Westlands,Kitengela,Maisonette,4,3,50000,No,Yes,200000,Kitengela,Any,3,2,Any
+62,Embakasi,Kitengela,Apartment,2,2,21000,No,No,20000,Any,Apartment,2,0,Yes
+62,Kitengela,Kitengela,Apartment,2,2,21000,No,No,15000,Any,Any,2,1,No
+64,Rongai,South C,Apartment,2,1,48000,No,No,25000,Any,Any,3,2,No
+64,Rongai,South C,Apartment,2,1,48000,No,No,30000,Any,Any,2,1,Any
+64,South C,South C,Apartment,2,1,48000,No,No,75000,Any,Any,2,2,Yes
+66,Syokimau,Syokimau,Maisonette,4,4,78000,No,Yes,110000,Any,Any,4,0,No
+66,Syokimau,Syokimau,Maisonette,4,4,78000,No,Yes,15000,Syokimau,Apartment,0,1,No
+67,Karen,Karen,Apartment,2,2,101000,No,Yes,120000,Any,Apartment,2,0,Any
+68,Kitengela,Kitengela,Apartment,3,3,24000,No,Yes,40000,Any,Any,2,1,No
+69,Karen,Lang'ata,Bungalow,4,4,133000,No,No,85000,Any,Apartment,1,1,No
+70,South B,Westlands,Maisonette,3,3,269000,Yes,No,40000,Any,Townhouse,2,2,Any
+71,Karen,Westlands,Apartment,2,2,111000,No,No,105000,Any,Apartment,2,2,No
+71,South C,Westlands,Apartment,2,2,111000,No,No,130000,Westlands,Any,3,0,Any
+71,Ruaka,Westlands,Apartment,2,2,111000,No,No,30000,Any,Any,2,0,Any
+72,Syokimau,Syokimau,Apartment,2,2,38000,No,Yes,65000,Parklands,Any,2,2,Any
+72,Syokimau,Syokimau,Apartment,2,2,38000,No,No,35000,Any,Maisonette,0,1,No
+72,Kitengela,Syokimau,Apartment,2,2,38000,No,No,10000,Any,Any,3,0,Any
+73,Roysambu,Donholm,Apartment,2,1,26000,No,No,35000,Donholm,Apartment,2,2,Any
+73,South B,Donholm,Apartment,2,1,26000,No,Yes,80000,Any,Maisonette,2,1,Any
+73,Donholm,Donholm,Apartment,2,1,26000,No,No,40000,Donholm,Apartment,2,1,No
+75,Westlands,Donholm,Apartment,1,1,21000,No,Yes,45000,Any,Any,0,0,Any
+75,South B,Donholm,Apartment,1,1,21000,No,No,20000,Donholm,Apartment,0,1,Any
+76,Thika Road,Roysambu,Apartment,2,1,25000,No,Yes,35000,Any,Any,2,0,No
+76,Ruiru,Roysambu,Apartment,2,1,25000,No,Yes,25000,Roysambu,Apartment,2,0,Any
+77,Lang'ata,Lang'ata,Maisonette,4,4,149000,No,No,75000,Any,Any,1,1,Any
+77,Lavington,Lang'ata,Maisonette,4,4,149000,No,No,50000,Any,Apartment,1,1,Any
+78,Karen,Thika Road,Apartment,3,3,36000,No,No,150000,Any,Any,2,0,Any
+78,Thika Road,Thika Road,Apartment,3,3,36000,No,No,25000,Any,Townhouse,0,0,Any
+78,Roysambu,Thika Road,Apartment,3,3,36000,No,No,50000,Thika Road,Apartment,3,0,Any
+78,Ruiru,Thika Road,Apartment,3,3,36000,No,No,30000,Any,Apartment,3,0,Any
+78,Ruaka,Thika Road,Apartment,3,3,36000,No,Yes,50000,Any,Apartment,2,0,Any
+79,South B,South B,Apartment,0,1,14000,No,Yes,25000,South B,Apartment,0,0,Any
+79,Donholm,South B,Apartment,0,1,14000,No,No,15000,South B,Apartment,2,1,Any
+79,South C,South B,Apartment,0,1,14000,No,No,35000,Parklands,Apartment,0,1,Any
+80,Rongai,Lavington,Apartment,2,1,117000,No,No,15000,Any,Maisonette,1,1,Any
+80,Karen,Lavington,Apartment,2,1,117000,No,No,115000,Lavington,Apartment,0,1,Any
+82,Karen,Ngong Road,Apartment,0,1,22000,No,No,180000,Any,Apartment,2,0,Any
+82,Syokimau,Ngong Road,Apartment,0,1,22000,No,No,25000,Any,Any,0,1,Any
+82,Lang'ata,Ngong Road,Apartment,0,1,22000,No,No,25000,Any,Any,0,1,No
+82,Rongai,Ngong Road,Apartment,0,1,22000,No,No,30000,Ngong Road,Any,3,0,Any
+83,Parklands,Ruaka,Apartment,0,1,17000,No,No,155000,Any,Bungalow,2,0,Yes
+83,Roysambu,Ruaka,Apartment,0,1,17000,No,No,15000,Any,Apartment,1,1,Any
+85,South C,Ruaka,Apartment,0,1,16500,Yes,No,25000,Any,Any,0,1,No
+85,South C,Ruaka,Apartment,0,1,16500,Yes,No,15000,Any,Apartment,0,0,No
+86,Lang'ata,Ngong Road,Apartment,1,1,36000,No,Yes,45000,Any,Apartment,1,1,Any
+86,Roysambu,Ngong Road,Apartment,1,1,36000,No,No,25000,Any,Any,1,0,Any
+86,Karen,Ngong Road,Apartment,1,1,36000,No,No,40000,Ngong Road,Maisonette,1,0,Any
+86,Kilimani,Ngong Road,Apartment,1,1,36000,No,Yes,70000,Ngong Road,Any,0,0,Any
+87,Rongai,Ngong Road,Maisonette,4,4,145000,No,No,15000,Ngong Road,Any,0,0,Any
+87,Parklands,Ngong Road,Maisonette,4,4,145000,No,Yes,430000,Any,Any,4,4,Any
+87,Kilimani,Ngong Road,Maisonette,4,4,145000,No,No,165000,Kileleshwa,Apartment,3,0,Any
+88,Lang'ata,Thika Road,Apartment,2,2,29000,No,No,75000,Thika Road,Any,2,0,No
+88,Ruiru,Thika Road,Apartment,2,2,29000,No,No,25000,Any,Apartment,3,0,No
+88,South C,Thika Road,Apartment,2,2,29000,No,No,255000,Any,Any,4,4,No
+95,Lavington,Westlands,Apartment,1,1,65000,No,No,60000,Kilimani,Townhouse,0,0,Any
+95,Embakasi,Westlands,Apartment,1,1,65000,No,No,35000,Any,Any,1,0,No
+95,Lavington,Westlands,Apartment,1,1,65000,No,No,80000,Westlands,Any,0,0,Yes
+95,Karen,Westlands,Apartment,1,1,65000,No,No,105000,Kileleshwa,Townhouse,1,0,Any
+96,Kilimani,Westlands,Apartment,2,2,91000,No,No,90000,Westlands,Townhouse,2,1,No
+96,South C,Westlands,Apartment,2,2,91000,No,No,85000,Westlands,Apartment,2,0,No
+96,Ruaka,Westlands,Apartment,2,2,91000,No,No,25000,Any,Any,2,0,Any
+96,Westlands,Westlands,Apartment,2,2,91000,No,No,95000,Any,Apartment,2,2,No
+96,Lavington,Westlands,Apartment,2,2,91000,No,Yes,120000,Any,Apartment,2,2,Any
+96,Kilimani,Westlands,Apartment,2,2,91000,No,No,90000,Any,Bungalow,2,0,Yes
+96,Parklands,Westlands,Apartment,2,2,91000,No,No,120000,Westlands,Apartment,2,0,Any
+97,Syokimau,Embakasi,Apartment,1,1,20000,Yes,Yes,30000,Embakasi,Apartment,1,1,Any
+97,Thika Road,Embakasi,Apartment,1,1,20000,Yes,Yes,20000,Embakasi,Apartment,1,0,Any
+97,Embakasi,Embakasi,Apartment,1,1,20000,Yes,No,20000,Embakasi,Apartment,0,0,Yes
+98,Ruaka,South B,Apartment,2,1,40000,No,No,40000,Parklands,Apartment,2,0,Any
+98,Kasarani,South B,Apartment,2,1,40000,No,No,40000,Any,Maisonette,2,0,Any
+99,Kasarani,South C,Apartment,1,1,37000,No,No,20000,Any,Apartment,1,1,Any
+100,Syokimau,Parklands,Apartment,2,2,89000,No,No,20000,Parklands,Maisonette,1,1,No
+102,Thika Road,South C,Apartment,3,2,102000,Yes,No,15000,Any,Any,1,1,No
+103,Syokimau,South B,Apartment,0,1,17500,No,No,40000,South B,Apartment,2,0,No
+103,Westlands,South B,Apartment,0,1,17500,No,Yes,75000,Any,Apartment,0,0,Any
+103,Donholm,South B,Apartment,0,1,17500,No,Yes,20000,South B,Any,0,0,Any
+104,South B,South B,Apartment,3,2,62000,Yes,No,110000,South B,Maisonette,3,0,Any
+104,Kasarani,South B,Apartment,3,2,62000,Yes,No,70000,Parklands,Apartment,3,0,Any
+105,South B,Lang'ata,Apartment,1,1,30000,No,Yes,40000,Any,Any,0,0,No
+105,Westlands,Lang'ata,Apartment,1,1,30000,No,No,90000,Any,Bungalow,0,0,Any
+105,Lavington,Lang'ata,Apartment,1,1,30000,No,Yes,75000,Lang'ata,Apartment,0,1,Any
+106,Kilimani,Rongai,Apartment,4,3,40000,No,Yes,65000,Any,Any,0,0,Any
+107,Syokimau,Kitengela,Maisonette,4,4,48000,No,No,40000,Any,Apartment,2,1,Yes
+108,South B,Ngong Road,Apartment,1,1,43000,No,Yes,45000,Any,Any,1,1,No
+109,Ruiru,Ruiru,Bungalow,3,4,42000,No,No,15000,Ruiru,Apartment,2,0,Yes
+110,Embakasi,South C,Apartment,0,1,21000,No,No,75000,Any,Apartment,3,3,Any
+110,Rongai,South C,Apartment,0,1,21000,No,No,35000,South C,Bungalow,4,3,No
+110,Donholm,South C,Apartment,0,1,21000,No,No,35000,South C,Any,2,1,Any
+112,Roysambu,Syokimau,Apartment,1,1,26000,No,No,25000,Any,Any,0,0,Any
+112,Thika Road,Syokimau,Apartment,1,1,26000,No,No,25000,Kasarani,Townhouse,1,0,No
+113,Lavington,Kilimani,Apartment,0,1,40000,Yes,No,80000,Any,Apartment,0,0,Any
+113,Kilimani,Kilimani,Apartment,0,1,40000,Yes,No,55000,Kilimani,Any,1,0,No
+113,Westlands,Kilimani,Apartment,0,1,40000,Yes,No,40000,Kilimani,Any,0,0,Any
+114,Rongai,Rongai,Maisonette,4,4,62000,Yes,No,60000,Rongai,Apartment,3,0,No
+115,South C,Parklands,Apartment,1,1,52000,No,Yes,55000,Parklands,Apartment,1,1,Any
+115,South C,Parklands,Apartment,1,1,52000,No,No,20000,Parklands,Apartment,1,1,Any
+117,Westlands,Westlands,Apartment,2,2,99000,No,No,175000,Westlands,Bungalow,2,1,Any
+117,South B,Westlands,Apartment,2,2,99000,No,No,20000,Any,Apartment,0,0,No
+120,Kitengela,Embakasi,Apartment,1,1,16500,No,No,10000,Embakasi,Apartment,2,2,No
+120,Embakasi,Embakasi,Apartment,1,1,16500,No,Yes,30000,Embakasi,Apartment,0,0,Any
+120,Kilimani,Embakasi,Apartment,1,1,16500,No,Yes,80000,Any,Any,0,0,Any
+121,Kitengela,Lang'ata,Maisonette,4,4,100000,No,No,25000,Lang'ata,Bungalow,2,0,Yes
+121,Rongai,Lang'ata,Maisonette,4,4,100000,No,No,45000,Lang'ata,Apartment,3,0,Any
+122,Thika Road,Kitengela,Bungalow,4,5,67000,No,No,15000,Any,Apartment,1,0,No
+124,Rongai,Karen,Townhouse,4,4,304000,Yes,No,25000,Lang'ata,Apartment,2,0,Yes
+125,Syokimau,Ruaka,Apartment,2,2,32000,No,No,30000,Syokimau,Any,2,2,Any
+125,Embakasi,Ruaka,Apartment,2,2,32000,No,No,30000,Ruaka,Any,2,1,Any
+125,Ruaka,Ruaka,Apartment,2,2,32000,No,Yes,100000,Any,Any,2,1,No
+126,Syokimau,Kitengela,Apartment,3,3,27000,No,Yes,35000,Kitengela,Apartment,0,0,Any
+127,Ruaka,Kileleshwa,Maisonette,4,3,234000,No,No,45000,Kileleshwa,Any,1,0,Yes
+127,Parklands,Kileleshwa,Maisonette,4,3,234000,No,Yes,290000,Kileleshwa,Apartment,4,3,Any
+128,Thika Road,Roysambu,Apartment,2,1,25000,No,No,25000,Roysambu,Apartment,2,2,Any
+128,Ruaka,Roysambu,Apartment,2,1,25000,No,Yes,25000,Any,Any,0,1,Any
+129,Ruaka,Lang'ata,Townhouse,3,2,106000,No,No,110000,Kileleshwa,Any,3,2,No
+130,Lang'ata,Lang'ata,Apartment,2,1,67000,Yes,Yes,90000,Lang'ata,Apartment,2,0,No
+131,Westlands,Ngong Road,Apartment,2,1,73000,No,No,100000,Any,Maisonette,3,0,Yes
+131,South C,Ngong Road,Apartment,2,1,73000,No,No,85000,Westlands,Apartment,2,2,Any
+131,Kilimani,Ngong Road,Apartment,2,1,73000,No,Yes,90000,Ngong Road,Apartment,1,1,No
+132,Thika Road,Ruiru,Townhouse,3,3,43000,No,Yes,45000,Ruiru,Any,3,2,Any
+133,Kileleshwa,South C,Apartment,0,1,16500,No,Yes,85000,Any,Any,0,1,Any
+135,Donholm,Westlands,Townhouse,4,4,287000,No,No,20000,Any,Any,0,0,Any
+136,Parklands,Lavington,Maisonette,3,3,278000,Yes,No,50000,Lavington,Apartment,2,0,No
+138,Thika Road,Kilimani,Apartment,2,2,69000,No,No,25000,Any,Apartment,1,1,Any
+138,Lang'ata,Kilimani,Apartment,2,2,69000,No,No,85000,Kilimani,Bungalow,3,0,No
+138,Westlands,Kilimani,Apartment,2,2,69000,No,No,160000,Kilimani,Any,2,0,Yes
+138,Kilimani,Kilimani,Apartment,2,2,69000,No,Yes,145000,Any,Any,2,0,No
+139,Lavington,Ruaka,Apartment,3,2,64000,No,Yes,100000,Any,Any,0,0,Any
+140,Lang'ata,South C,Apartment,1,1,36000,No,No,40000,Any,Bungalow,1,0,Any
+140,Kileleshwa,South C,Apartment,1,1,36000,No,No,135000,South C,Maisonette,1,1,No
+142,Roysambu,Karen,Maisonette,4,5,231000,No,No,30000,Any,Any,1,0,Any
+146,Kileleshwa,Kilimani,Apartment,0,1,44000,Yes,No,200000,Lavington,Apartment,3,0,No
+146,Kasarani,Kilimani,Apartment,0,1,44000,Yes,No,15000,Any,Apartment,0,0,No
+147,Kitengela,Donholm,Apartment,1,1,17500,No,No,20000,Donholm,Townhouse,1,1,No
+147,Kitengela,Donholm,Apartment,1,1,17500,No,No,20000,Any,Any,1,1,Any
+148,Kileleshwa,Kileleshwa,Apartment,0,1,41000,Yes,Yes,105000,Kileleshwa,Apartment,0,1,Any
+149,Embakasi,Karen,Maisonette,4,4,234000,No,No,50000,Any,Any,3,2,No
+149,Kileleshwa,Karen,Maisonette,4,4,234000,No,No,225000,Any,Maisonette,4,3,Any
+150,Ngong Road,Kilimani,Apartment,1,1,42000,No,No,85000,Any,Apartment,3,0,Any
+150,Kilimani,Kilimani,Apartment,1,1,42000,No,Yes,45000,Any,Apartment,1,1,No
+150,Lang'ata,Kilimani,Apartment,1,1,42000,No,Yes,45000,Kilimani,Any,1,0,No
+150,Lavington,Kilimani,Apartment,1,1,42000,No,No,40000,Any,Townhouse,1,0,No
+150,Lang'ata,Kilimani,Apartment,1,1,42000,No,No,40000,Karen,Any,1,0,Any
+150,Parklands,Kilimani,Apartment,1,1,42000,No,No,150000,Kilimani,Bungalow,2,0,No
+151,Syokimau,Syokimau,Maisonette,3,3,55000,No,No,60000,Any,Apartment,3,2,Any
+151,Kitengela,Syokimau,Maisonette,3,3,55000,No,Yes,55000,Syokimau,Any,2,0,Any
+152,Embakasi,South B,Apartment,2,1,53000,Yes,No,35000,Any,Maisonette,3,0,Yes
+152,South C,South B,Apartment,2,1,53000,Yes,No,55000,Any,Any,2,0,No
+152,Syokimau,South B,Apartment,2,1,53000,Yes,No,50000,South B,Maisonette,2,1,Any
+153,Donholm,Karen,Bungalow,2,1,144000,Yes,No,15000,Donholm,Apartment,2,0,Any
+153,Kilimani,Karen,Bungalow,2,1,144000,Yes,No,125000,Karen,Any,3,2,Yes
+154,South C,Lang'ata,Apartment,2,2,44000,No,Yes,45000,Any,Any,2,0,Any
+154,Kasarani,Lang'ata,Apartment,2,2,44000,No,No,40000,Lang'ata,Townhouse,2,0,Yes
+154,Lang'ata,Lang'ata,Apartment,2,2,44000,No,No,45000,Lang'ata,Any,2,0,Any
+154,Karen,Lang'ata,Apartment,2,2,44000,No,Yes,80000,Lang'ata,Any,0,1,Any
+154,Karen,Lang'ata,Apartment,2,2,44000,No,No,75000,Any,Maisonette,2,0,No
+155,Kilimani,South B,Apartment,2,1,40000,No,Yes,215000,South B,Any,2,1,Any
+155,South B,South B,Apartment,2,1,40000,No,No,55000,South B,Any,2,0,Yes
+155,Syokimau,South B,Apartment,2,1,40000,No,No,15000,Any,Maisonette,2,0,Any
+155,Donholm,South B,Apartment,2,1,40000,No,No,25000,South C,Any,2,2,Any
+156,Kitengela,Kitengela,Apartment,3,3,37000,No,No,35000,Kitengela,Apartment,4,0,No
+160,Ruiru,Kilimani,Apartment,3,3,145000,No,No,20000,Any,Any,0,0,No
+160,Westlands,Kilimani,Apartment,3,3,145000,No,No,150000,Kilimani,Any,2,0,Any
+160,Westlands,Kilimani,Apartment,3,3,145000,No,No,140000,Any,Any,2,0,Any
+160,Rongai,Kilimani,Apartment,3,3,145000,No,No,20000,Kilimani,Any,3,0,Any
+160,Embakasi,Kilimani,Apartment,3,3,145000,No,No,20000,Any,Apartment,1,1,No
+160,Ngong Road,Kilimani,Apartment,3,3,145000,No,No,70000,Any,Apartment,3,0,Any
+161,Thika Road,Kasarani,Apartment,1,1,22000,No,No,25000,Any,Apartment,1,0,Any
+162,Donholm,Donholm,Townhouse,3,2,63000,No,Yes,95000,Any,Any,3,0,Any
+163,South C,South C,Apartment,3,2,64000,No,No,50000,Any,Any,3,2,No
+163,Rongai,South C,Apartment,3,2,64000,No,No,40000,Roysambu,Any,3,0,No
+166,Ngong Road,Ngong Road,Apartment,1,1,34000,No,No,50000,Ngong Road,Apartment,3,2,Any
+166,Kileleshwa,Ngong Road,Apartment,1,1,34000,No,No,85000,Ngong Road,Bungalow,0,0,No
+167,Lang'ata,South C,Apartment,3,2,71000,No,No,75000,Any,Maisonette,3,3,No
+167,Roysambu,South C,Apartment,3,2,71000,No,No,55000,Any,Townhouse,3,0,Any
+168,Ngong Road,Lang'ata,Apartment,2,2,67000,Yes,No,230000,Kilimani,Any,3,3,Any
+168,Rongai,Lang'ata,Apartment,2,2,67000,Yes,No,40000,Any,Bungalow,4,3,Any
+168,Parklands,Lang'ata,Apartment,2,2,67000,Yes,No,65000,Parklands,Any,2,0,No
+171,Lang'ata,Ngong Road,Apartment,3,2,67000,No,Yes,90000,Ngong Road,Any,2,1,Any
+171,Lang'ata,Ngong Road,Apartment,3,2,67000,No,Yes,75000,Ngong Road,Any,2,0,Any
+171,Lavington,Ngong Road,Apartment,3,2,67000,No,Yes,205000,Ngong Road,Apartment,2,2,No
+171,Ngong Road,Ngong Road,Apartment,3,2,67000,No,No,150000,Any,Any,3,2,Yes
+173,Lang'ata,Lang'ata,Maisonette,4,3,122000,No,No,80000,Lang'ata,Maisonette,2,0,Any
+173,Ngong Road,Lang'ata,Maisonette,4,3,122000,No,No,140000,Lang'ata,Apartment,4,0,Any
+174,Rongai,Rongai,Apartment,1,1,13500,No,No,30000,Any,Maisonette,1,1,Any
+176,Kasarani,Parklands,Apartment,2,1,84000,No,No,40000,Parklands,Maisonette,2,1,Any
+176,Kasarani,Parklands,Apartment,2,1,84000,No,No,20000,Parklands,Any,0,0,Any
+176,Kitengela,Parklands,Apartment,2,1,84000,No,No,15000,Any,Apartment,0,1,No
+178,Syokimau,Syokimau,Apartment,2,1,31000,No,No,15000,Any,Townhouse,1,1,Any
+178,Syokimau,Syokimau,Apartment,2,1,31000,No,Yes,35000,Any,Any,1,1,No
+180,South B,Rongai,Apartment,2,1,23000,No,Yes,40000,Rongai,Apartment,0,1,No
+181,Embakasi,South B,Apartment,4,3,65000,No,No,60000,Any,Any,3,3,No
+181,Westlands,South B,Apartment,4,3,65000,No,No,140000,South B,Maisonette,3,0,No
+181,South C,South B,Apartment,4,3,65000,No,No,75000,Kilimani,Apartment,4,3,No
+181,Kasarani,South B,Apartment,4,3,65000,No,No,90000,Any,Maisonette,2,1,Any
+181,Kitengela,South B,Apartment,4,3,65000,No,Yes,70000,South B,Any,4,0,No
+181,Donholm,South B,Apartment,4,3,65000,No,Yes,105000,Any,Apartment,4,0,No
+182,Kasarani,Ngong Road,Apartment,1,1,39000,No,No,55000,Ngong Road,Any,4,3,No
+182,South C,Ngong Road,Apartment,1,1,39000,No,Yes,55000,Any,Apartment,0,0,Any
+182,Kileleshwa,Ngong Road,Apartment,1,1,39000,No,No,55000,Any,Maisonette,1,0,Any
+182,Ngong Road,Ngong Road,Apartment,1,1,39000,No,No,50000,South B,Apartment,0,0,No
+184,Westlands,Syokimau,Apartment,2,1,32000,No,Yes,135000,Any,Apartment,0,0,Any
+185,South B,Kileleshwa,Apartment,1,1,56000,No,No,90000,Any,Any,3,2,Yes
+185,Ruaka,Kileleshwa,Apartment,1,1,56000,No,No,25000,Kileleshwa,Maisonette,0,0,Any
+185,Ngong Road,Kileleshwa,Apartment,1,1,56000,No,No,30000,Kileleshwa,Apartment,2,0,No
+185,Ngong Road,Kileleshwa,Apartment,1,1,56000,No,Yes,60000,Any,Apartment,1,0,Any
+186,Westlands,Westlands,Apartment,3,3,133000,No,No,125000,Westlands,Apartment,1,0,Any
+186,South B,Westlands,Apartment,3,3,133000,No,No,20000,Westlands,Any,1,0,Any
+186,Embakasi,Westlands,Apartment,3,3,133000,No,No,70000,Westlands,Apartment,4,0,No
+187,Thika Road,Thika Road,Apartment,3,2,43000,No,No,115000,Kasarani,Any,3,3,Any
+187,Ruaka,Thika Road,Apartment,3,2,43000,No,No,45000,Any,Apartment,3,0,Any
+187,Parklands,Thika Road,Apartment,3,2,43000,No,No,75000,Any,Apartment,0,1,Any
+188,Syokimau,Embakasi,Apartment,0,1,9000,No,No,25000,Embakasi,Any,1,0,Any
+189,Parklands,Westlands,Apartment,2,1,161000,Yes,No,50000,Westlands,Apartment,2,0,Any
+190,Embakasi,Embakasi,Apartment,3,3,43000,No,Yes,55000,Embakasi,Apartment,3,3,Any
+191,Kasarani,Kasarani,Apartment,1,1,21000,No,No,20000,Kasarani,Apartment,1,1,Yes
+191,Thika Road,Kasarani,Apartment,1,1,21000,No,No,20000,Kasarani,Apartment,0,1,No
+192,Kileleshwa,Kilimani,Apartment,2,2,89000,No,No,100000,Any,Any,2,1,Any
+192,Westlands,Kilimani,Apartment,2,2,89000,No,Yes,120000,Kilimani,Any,2,0,No
+193,Roysambu,Thika Road,Apartment,1,1,24000,No,No,45000,Thika Road,Any,2,0,Any
+193,Kasarani,Thika Road,Apartment,1,1,24000,No,Yes,25000,Thika Road,Maisonette,1,0,Any
+193,Syokimau,Thika Road,Apartment,1,1,24000,No,No,25000,Any,Any,0,1,No
+194,Lavington,Embakasi,Townhouse,3,3,50000,No,No,65000,Embakasi,Maisonette,0,0,Any
+195,Roysambu,Rongai,Apartment,3,2,34000,No,No,30000,Any,Any,4,0,No
+196,Karen,Kileleshwa,Apartment,2,1,82000,Yes,No,75000,Kileleshwa,Any,1,1,No
+196,Lavington,Kileleshwa,Apartment,2,1,82000,Yes,Yes,115000,Any,Apartment,0,1,Any
+196,Karen,Kileleshwa,Apartment,2,1,82000,Yes,Yes,105000,Kileleshwa,Apartment,2,1,Any
+197,Lang'ata,Westlands,Apartment,2,2,151000,Yes,No,25000,Any,Any,0,1,No
+197,Ruaka,Westlands,Apartment,2,2,151000,Yes,No,30000,Westlands,Any,1,1,Any
+198,South B,Ngong Road,Apartment,1,1,51000,No,No,65000,Any,Any,2,0,Any
+199,Thika Road,Kasarani,Apartment,3,3,41000,No,No,30000,Any,Apartment,2,2,Yes
+199,Kasarani,Kasarani,Apartment,3,3,41000,No,No,15000,Kasarani,Apartment,0,0,Any
+199,Ngong Road,Kasarani,Apartment,3,3,41000,No,Yes,70000,Kasarani,Bungalow,2,0,Any
+200,Thika Road,Ruiru,Maisonette,3,4,36000,No,No,50000,Ruiru,Apartment,3,0,No
+201,Embakasi,Roysambu,Apartment,1,1,18500,No,No,10000,South C,Apartment,2,0,No
+202,Kileleshwa,South B,Maisonette,3,3,72000,No,No,140000,Lavington,Any,2,2,No
+202,South C,South B,Maisonette,3,3,72000,No,No,30000,South B,Apartment,0,1,Yes
+202,Donholm,South B,Maisonette,3,3,72000,No,No,40000,Any,Any,3,2,Any
+202,South B,South B,Maisonette,3,3,72000,No,No,70000,Any,Apartment,3,0,No
+202,South C,South B,Maisonette,3,3,72000,No,Yes,120000,South B,Apartment,2,2,Any
+203,Lavington,Ngong Road,Apartment,4,4,120000,No,Yes,300000,Ngong Road,Any,3,0,No
+203,Karen,Ngong Road,Apartment,4,4,120000,No,Yes,265000,Any,Any,4,4,No
+203,Ruiru,Ngong Road,Apartment,4,4,120000,No,No,15000,Ngong Road,Bungalow,1,0,Any
+203,Parklands,Ngong Road,Apartment,4,4,120000,No,Yes,190000,Any,Any,4,0,Any
+204,Parklands,Kileleshwa,Apartment,0,1,37000,No,No,45000,Kileleshwa,Apartment,0,0,Any
+204,Ruaka,Kileleshwa,Apartment,0,1,37000,No,No,15000,Any,Apartment,0,0,Any
+204,Kilimani,Kileleshwa,Apartment,0,1,37000,No,Yes,50000,Kileleshwa,Any,0,1,No
+208,Roysambu,Embakasi,Apartment,2,1,26000,No,No,25000,Any,Apartment,2,0,Any
+208,Kitengela,Embakasi,Apartment,2,1,26000,No,No,55000,Embakasi,Maisonette,3,0,Any
+209,Thika Road,Kasarani,Apartment,2,2,36000,Yes,No,35000,Kasarani,Bungalow,2,0,No
+211,Kilimani,Karen,Apartment,1,1,68000,No,No,120000,Lavington,Any,0,0,Any
+211,Lavington,Karen,Apartment,1,1,68000,No,Yes,90000,Any,Apartment,0,0,Any
+212,Embakasi,Westlands,Maisonette,3,3,191000,No,No,25000,Westlands,Any,3,0,Any
+213,Embakasi,Lavington,Apartment,2,2,127000,No,No,15000,Any,Apartment,2,2,Any
+213,Thika Road,Lavington,Apartment,2,2,127000,No,No,35000,Any,Any,0,0,No
+213,Kilimani,Lavington,Apartment,2,2,127000,No,No,60000,Lavington,Any,1,1,Any
+213,Westlands,Lavington,Apartment,2,2,127000,No,Yes,250000,Lavington,Any,2,1,Any
+214,South C,South C,Apartment,0,1,20000,No,No,25000,South C,Townhouse,0,1,No
+214,Ngong Road,South C,Apartment,0,1,20000,No,No,40000,Any,Maisonette,0,0,Any
+214,Roysambu,South C,Apartment,0,1,20000,No,Yes,25000,Any,Apartment,0,0,Any
+214,Roysambu,South C,Apartment,0,1,20000,No,No,20000,Kasarani,Any,0,0,No
+216,Embakasi,Syokimau,Apartment,2,1,32000,No,No,50000,Any,Maisonette,4,0,Any
+216,Kitengela,Syokimau,Apartment,2,1,32000,No,No,10000,Any,Apartment,1,0,No
+216,Kitengela,Syokimau,Apartment,2,1,32000,No,No,20000,Kilimani,Any,0,1,Any
+216,Donholm,Syokimau,Apartment,2,1,32000,No,No,20000,Any,Any,2,2,Any
+220,Rongai,Ruaka,Apartment,3,2,58000,No,No,50000,Ruaka,Any,3,0,Any
+221,Rongai,Kilimani,Apartment,3,2,156000,Yes,No,10000,Kilimani,Any,0,1,Any
+222,Parklands,Parklands,Apartment,4,3,150000,No,No,140000,Any,Apartment,3,3,No
+222,South B,Parklands,Apartment,4,3,150000,No,No,35000,Parklands,Any,1,1,Any
+222,Embakasi,Parklands,Apartment,4,3,150000,No,No,25000,Any,Maisonette,2,2,No
+223,Ngong Road,Kilimani,Apartment,3,2,127000,No,Yes,135000,Kilimani,Apartment,2,1,Any
+224,Roysambu,Syokimau,Maisonette,3,4,54000,No,No,50000,Any,Any,3,3,Yes
+225,Kileleshwa,Westlands,Apartment,1,1,67000,No,No,80000,Ngong Road,Apartment,0,0,Any
+225,Donholm,Westlands,Apartment,1,1,67000,No,No,45000,Westlands,Any,2,0,Any
+226,Ruiru,Ruiru,Maisonette,4,5,53000,No,No,40000,Any,Apartment,3,3,No
+227,Kitengela,South C,Apartment,3,2,83000,No,No,10000,Any,Bungalow,0,1,No
+228,Kitengela,Kitengela,Apartment,0,1,7000,No,Yes,10000,Any,Any,0,0,Any
+228,Kitengela,Kitengela,Apartment,0,1,7000,No,Yes,15000,Kitengela,Any,2,2,Any
+228,Kitengela,Kitengela,Apartment,0,1,7000,No,No,15000,Rongai,Apartment,0,1,No
+231,Karen,Lang'ata,Apartment,1,1,32000,No,No,40000,Any,Maisonette,1,0,No
+231,Lang'ata,Lang'ata,Apartment,1,1,32000,No,No,30000,Lang'ata,Apartment,1,1,Yes
+232,South C,South C,Apartment,2,1,49000,No,Yes,100000,South C,Any,2,0,No
+232,Lavington,South C,Apartment,2,1,49000,No,Yes,80000,Any,Any,0,0,No
+233,Embakasi,Kasarani,Apartment,1,1,16000,No,No,15000,Any,Any,1,1,Any
+233,Ruiru,Kasarani,Apartment,1,1,16000,No,No,15000,Kasarani,Any,1,0,Any
+233,Kitengela,Kasarani,Apartment,1,1,16000,No,No,15000,Any,Townhouse,1,0,Yes
+233,Donholm,Kasarani,Apartment,1,1,16000,No,Yes,20000,Kasarani,Any,1,0,Any
+235,Ruiru,Thika Road,Apartment,1,1,21000,No,No,25000,Kasarani,Maisonette,1,0,Any
+236,Embakasi,South C,Apartment,1,1,30000,No,No,20000,South C,Any,2,0,Any
+236,Ngong Road,South C,Apartment,1,1,30000,No,No,30000,Any,Any,0,1,Yes
+237,Kasarani,Donholm,Apartment,0,1,10500,No,Yes,15000,Any,Townhouse,0,0,Any
+237,Ruiru,Donholm,Apartment,0,1,10500,No,No,15000,Kitengela,Apartment,2,2,Yes
+237,Thika Road,Donholm,Apartment,0,1,10500,No,Yes,20000,Donholm,Apartment,0,0,Any
+237,Parklands,Donholm,Apartment,0,1,10500,No,No,40000,Any,Bungalow,0,0,Any
+237,Syokimau,Donholm,Apartment,0,1,10500,No,No,40000,Karen,Any,2,0,No
+238,Kilimani,Karen,Bungalow,3,4,238000,Yes,No,235000,Any,Townhouse,3,2,Any
+240,Lavington,South B,Apartment,2,1,35000,No,No,180000,Any,Bungalow,3,0,Any
+241,Ruaka,Kilimani,Apartment,3,3,117000,No,No,25000,Any,Apartment,0,0,Any
+241,Ngong Road,Kilimani,Apartment,3,3,117000,No,No,285000,Kilimani,Apartment,4,3,Any
+242,Ngong Road,South C,Apartment,2,1,44000,No,No,85000,Ngong Road,Any,2,0,Any
+242,South C,South C,Apartment,2,1,44000,No,Yes,55000,Any,Apartment,2,1,Any
+242,Embakasi,South C,Apartment,2,1,44000,No,No,25000,South C,Any,2,0,Any
+242,Rongai,South C,Apartment,2,1,44000,No,No,30000,Rongai,Apartment,2,0,No
+243,Kileleshwa,Ruaka,Apartment,2,2,42000,No,No,110000,Kileleshwa,Any,0,1,No
+244,South C,Westlands,Apartment,2,2,119000,No,No,30000,Westlands,Apartment,1,1,Any
+244,Parklands,Westlands,Apartment,2,2,119000,No,No,60000,Westlands,Any,3,3,Any
+244,Kasarani,Westlands,Apartment,2,2,119000,No,No,55000,Westlands,Any,2,1,Any
+245,Roysambu,Roysambu,Apartment,3,2,44000,No,No,40000,Any,Townhouse,3,0,Any
+245,Ruiru,Roysambu,Apartment,3,2,44000,No,No,10000,South B,Any,1,0,Any
+246,Roysambu,Thika Road,Apartment,2,2,35000,No,Yes,45000,Any,Maisonette,0,1,No
+246,Donholm,Thika Road,Apartment,2,2,35000,No,No,35000,Any,Apartment,2,2,Any
+247,Thika Road,Kasarani,Apartment,1,1,25000,No,Yes,45000,Any,Apartment,0,0,Any
+249,Syokimau,Kileleshwa,Apartment,1,1,53000,No,No,30000,Kileleshwa,Any,2,0,Any
+249,Westlands,Kileleshwa,Apartment,1,1,53000,No,No,55000,Kileleshwa,Maisonette,0,1,No
+249,Lavington,Kileleshwa,Apartment,1,1,53000,No,No,230000,Kileleshwa,Any,4,0,Any
+250,Parklands,Westlands,Apartment,1,1,67000,No,No,100000,Any,Any,3,0,No
+253,Ngong Road,Donholm,Townhouse,3,3,53000,No,Yes,80000,Donholm,Townhouse,2,1,No
+253,Roysambu,Donholm,Townhouse,3,3,53000,No,No,40000,Donholm,Any,0,1,Any
+254,Ngong Road,Kileleshwa,Apartment,1,1,51000,No,Yes,90000,Any,Any,1,1,Any
+254,Ruaka,Kileleshwa,Apartment,1,1,51000,No,No,30000,Kileleshwa,Any,0,1,Any
+254,Karen,Kileleshwa,Apartment,1,1,51000,No,No,50000,Kileleshwa,Any,0,0,Any
+255,Lang'ata,Lavington,Maisonette,5,5,313000,No,No,105000,Lavington,Apartment,1,1,No
+258,Thika Road,Thika Road,Maisonette,5,5,112000,No,No,55000,Thika Road,Any,4,3,Any
+259,Westlands,Parklands,Apartment,2,1,70000,No,Yes,120000,Parklands,Any,2,1,Any
+259,Kitengela,Parklands,Apartment,2,1,70000,No,Yes,10000,Any,Apartment,2,2,Any
+260,Ngong Road,Ngong Road,Apartment,2,2,68000,No,Yes,65000,Any,Apartment,2,1,No
+260,Kilimani,Ngong Road,Apartment,2,2,68000,No,No,95000,Kilimani,Any,4,3,No
+260,Kileleshwa,Ngong Road,Apartment,2,2,68000,No,No,75000,Ngong Road,Apartment,2,0,Any
+260,Parklands,Ngong Road,Apartment,2,2,68000,No,No,75000,Parklands,Any,1,1,Any
+261,Parklands,Kileleshwa,Apartment,1,1,58000,No,Yes,85000,Kileleshwa,Apartment,0,1,Any
+261,Westlands,Kileleshwa,Apartment,1,1,58000,No,No,95000,Any,Bungalow,1,0,Yes
+261,Westlands,Kileleshwa,Apartment,1,1,58000,No,No,55000,Kileleshwa,Any,1,0,Any
+261,Kileleshwa,Kileleshwa,Apartment,1,1,58000,No,Yes,85000,Any,Townhouse,0,0,Any
+263,Kitengela,Kitengela,Bungalow,3,4,39000,No,No,45000,Any,Apartment,3,0,Any
+265,South B,Lavington,Bungalow,3,3,288000,Yes,No,10000,Lavington,Any,1,0,Any
+265,South B,Lavington,Bungalow,3,3,288000,Yes,No,130000,Any,Any,3,0,No
+265,Lavington,Lavington,Bungalow,3,3,288000,Yes,No,70000,Westlands,Maisonette,1,1,Any
+266,Kitengela,Syokimau,Townhouse,4,4,91000,No,No,15000,Syokimau,Apartment,1,0,Any
+266,Syokimau,Syokimau,Townhouse,4,4,91000,No,No,70000,Syokimau,Townhouse,3,0,Any
+266,Syokimau,Syokimau,Townhouse,4,4,91000,No,No,90000,Syokimau,Maisonette,3,3,Any
+267,Embakasi,Kasarani,Apartment,2,1,26000,No,No,25000,Any,Any,2,2,Yes
+267,Syokimau,Kasarani,Apartment,2,1,26000,No,No,30000,Any,Maisonette,3,3,No
+267,Kilimani,Kasarani,Apartment,2,1,26000,No,No,35000,Any,Maisonette,1,1,Yes
+267,Roysambu,Kasarani,Apartment,2,1,26000,No,No,25000,Any,Any,2,0,Any
+267,Ngong Road,Kasarani,Apartment,2,1,26000,No,No,180000,Any,Maisonette,3,2,No
+267,Rongai,Kasarani,Apartment,2,1,26000,No,No,25000,Any,Any,2,2,Any
+268,South C,South C,Apartment,1,1,33000,No,No,30000,South C,Any,0,1,Any
+268,Syokimau,South C,Apartment,1,1,33000,No,No,40000,Any,Any,1,0,Any
+269,Ngong Road,Lavington,Apartment,3,2,155000,No,No,95000,Any,Apartment,0,0,No
+269,Kasarani,Lavington,Apartment,3,2,155000,No,No,35000,Ruiru,Apartment,2,0,Any
+269,Kileleshwa,Lavington,Apartment,3,2,155000,No,No,150000,Any,Maisonette,2,0,Any
+270,Lavington,Parklands,Apartment,2,2,72000,No,No,310000,Any,Any,3,2,No
+271,Kilimani,Westlands,Apartment,3,2,171000,No,No,110000,Westlands,Any,2,0,Any
+271,Thika Road,Westlands,Apartment,3,2,171000,No,No,60000,Thika Road,Any,2,0,Yes
+272,Kilimani,Lang'ata,Apartment,2,2,63000,No,Yes,100000,Lang'ata,Any,2,1,Any
+272,Thika Road,Lang'ata,Apartment,2,2,63000,No,No,45000,Lang'ata,Any,2,0,No
+274,Ruiru,Karen,Maisonette,3,2,188000,Yes,No,15000,Karen,Apartment,2,0,Any
+276,Ruaka,Kileleshwa,Apartment,3,3,137000,No,No,60000,Kileleshwa,Any,2,1,Any
+276,Ngong Road,Kileleshwa,Apartment,3,3,137000,No,No,30000,Kileleshwa,Any,1,0,Any
+277,Westlands,Parklands,Apartment,2,1,78000,No,Yes,85000,Any,Apartment,0,0,No
+277,Westlands,Parklands,Apartment,2,1,78000,No,Yes,85000,Parklands,Any,0,0,Any
+277,Rongai,Parklands,Apartment,2,1,78000,No,No,15000,Any,Apartment,0,1,No
+277,Rongai,Parklands,Apartment,2,1,78000,No,No,20000,Parklands,Any,2,0,Any
+277,South C,Parklands,Apartment,2,1,78000,No,No,35000,Parklands,Townhouse,2,1,Any
+279,Kasarani,Donholm,Apartment,0,1,12000,No,Yes,30000,Any,Any,0,1,Any
+280,Westlands,Thika Road,Apartment,3,3,44000,No,Yes,370000,Thika Road,Any,3,2,Any
+280,Lang'ata,Thika Road,Apartment,3,3,44000,No,No,85000,Any,Apartment,2,0,Any
+281,Thika Road,Lavington,Apartment,4,3,292000,Yes,No,95000,Lavington,Any,3,3,Yes
+281,Syokimau,Lavington,Apartment,4,3,292000,Yes,No,15000,Lavington,Bungalow,1,0,Any
+281,Karen,Lavington,Apartment,4,3,292000,Yes,Yes,145000,Ngong Road,Any,2,0,Any
+281,Lang'ata,Lavington,Apartment,4,3,292000,Yes,No,100000,Lavington,Any,3,0,No
+281,Roysambu,Lavington,Apartment,4,3,292000,Yes,No,10000,Lavington,Any,1,0,Any
+283,Parklands,Westlands,Apartment,3,3,217000,Yes,No,110000,Any,Apartment,3,0,No
+284,Parklands,Kasarani,Apartment,3,3,54000,No,No,125000,Any,Any,1,1,Yes
+285,Kileleshwa,Donholm,Apartment,2,1,28000,No,Yes,125000,Donholm,Any,0,1,Any
+285,Lang'ata,Donholm,Apartment,2,1,28000,No,No,60000,Donholm,Bungalow,3,0,No
+286,South C,Westlands,Apartment,3,2,147000,No,No,100000,Any,Maisonette,4,4,Any
+287,Kasarani,Thika Road,Apartment,1,1,26000,No,Yes,30000,Thika Road,Any,0,1,Any
+288,Parklands,Parklands,Apartment,2,2,86000,No,No,35000,Any,Apartment,1,0,Any
+288,Roysambu,Parklands,Apartment,2,2,86000,No,No,40000,Any,Apartment,2,0,Any
+288,Westlands,Parklands,Apartment,2,2,86000,No,No,75000,Parklands,Any,0,0,No
+288,South B,Parklands,Apartment,2,2,86000,No,No,45000,Parklands,Any,3,3,Any
+288,Kasarani,Parklands,Apartment,2,2,86000,No,No,70000,Parklands,Any,4,0,No
+292,Syokimau,South B,Apartment,3,2,59000,No,No,10000,Syokimau,Apartment,0,1,Yes
+292,Lang'ata,South B,Apartment,3,2,59000,No,Yes,120000,South B,Apartment,3,0,Any
+292,South B,South B,Apartment,3,2,59000,No,Yes,100000,Any,Any,3,2,Any
+293,Lang'ata,Westlands,Apartment,1,1,64000,No,No,85000,Any,Any,1,1,Yes
+294,Kileleshwa,South C,Apartment,1,1,36000,No,Yes,40000,Any,Any,1,0,Any
+295,South C,Lang'ata,Apartment,0,1,23000,No,No,35000,Any,Townhouse,0,1,Any
+295,Syokimau,Lang'ata,Apartment,0,1,23000,No,No,25000,Lang'ata,Any,0,0,Yes
+295,Lang'ata,Lang'ata,Apartment,0,1,23000,No,No,40000,Any,Apartment,0,1,Yes
+295,Embakasi,Lang'ata,Apartment,0,1,23000,No,No,30000,Any,Apartment,2,0,Yes
+297,Donholm,Kitengela,Apartment,0,1,9500,No,No,75000,Any,Apartment,2,0,Any
+297,Syokimau,Kitengela,Apartment,0,1,9500,No,Yes,25000,Kitengela,Apartment,0,1,Any
+297,Kitengela,Kitengela,Apartment,0,1,9500,No,No,10000,Kitengela,Any,0,0,Any
+298,Kasarani,Lang'ata,Apartment,4,4,103000,No,Yes,160000,Any,Any,4,0,No
+298,Lang'ata,Lang'ata,Apartment,4,4,103000,No,Yes,260000,Any,Any,4,0,No
+298,Lang'ata,Lang'ata,Apartment,4,4,103000,No,Yes,170000,Lang'ata,Apartment,4,3,No
+299,Lang'ata,Ruaka,Apartment,3,2,55000,No,No,50000,Any,Any,1,0,Yes
+299,Ruaka,Ruaka,Apartment,3,2,55000,No,Yes,55000,Ruaka,Any,3,0,Any
+300,Embakasi,Syokimau,Maisonette,5,5,114000,No,No,120000,Syokimau,Any,4,0,Yes
+301,Syokimau,Embakasi,Apartment,4,4,55000,No,Yes,110000,Embakasi,Any,3,2,Any
+301,Embakasi,Embakasi,Apartment,4,4,55000,No,No,20000,Any,Apartment,2,0,No
+302,South C,Roysambu,Apartment,3,2,33000,No,No,80000,Roysambu,Any,3,3,Yes
+302,Syokimau,Roysambu,Apartment,3,2,33000,No,No,30000,Any,Any,3,0,Any
+302,Rongai,Roysambu,Apartment,3,2,33000,No,No,30000,Any,Any,3,3,No
+302,Thika Road,Roysambu,Apartment,3,2,33000,No,No,60000,Any,Any,3,0,No
+303,Donholm,South B,Apartment,1,1,21000,No,Yes,25000,Any,Apartment,0,0,Any
+304,Ruiru,Ruiru,Apartment,0,1,8500,No,Yes,10000,Any,Any,0,0,Any
+305,Rongai,Rongai,Apartment,1,1,14500,No,No,40000,Rongai,Apartment,3,2,Any
+308,Embakasi,Thika Road,Apartment,2,2,28000,No,Yes,45000,Any,Any,2,0,No
+308,Thika Road,Thika Road,Apartment,2,2,28000,No,No,30000,Roysambu,Apartment,1,0,Any
+313,Parklands,Parklands,Apartment,4,4,142000,No,Yes,150000,Parklands,Any,4,0,Any
+314,Thika Road,Thika Road,Apartment,2,2,31000,No,No,30000,Any,Any,2,1,No
+314,Ruiru,Thika Road,Apartment,2,2,31000,No,No,10000,Thika Road,Any,0,0,Any
+315,Ngong Road,Lavington,Maisonette,3,3,173000,No,No,50000,Any,Any,1,0,Any
+315,Ruaka,Lavington,Maisonette,3,3,173000,No,Yes,170000,Lavington,Any,4,4,Any
+315,South B,Lavington,Maisonette,3,3,173000,No,No,40000,South B,Any,2,2,Any
+316,Ruaka,South B,Apartment,1,1,22000,No,No,20000,South B,Apartment,1,1,Any
+316,Embakasi,South B,Apartment,1,1,22000,No,No,20000,South B,Any,0,0,No
+316,Donholm,South B,Apartment,1,1,22000,No,No,20000,South B,Apartment,1,1,Any
+316,Syokimau,South B,Apartment,1,1,22000,No,No,20000,South B,Apartment,0,0,Yes
+316,Donholm,South B,Apartment,1,1,22000,No,Yes,25000,Any,Apartment,0,1,Any
+317,Embakasi,Donholm,Apartment,3,3,42000,No,No,45000,Any,Any,3,2,Yes
+317,Kasarani,Donholm,Apartment,3,3,42000,No,No,40000,Donholm,Any,3,0,Any
+317,Kilimani,Donholm,Apartment,3,3,42000,No,Yes,125000,Any,Any,2,1,No
+318,Donholm,Lang'ata,Maisonette,5,5,184000,No,No,20000,Roysambu,Apartment,3,0,No
+319,Lang'ata,Ruaka,Apartment,1,1,32000,Yes,No,55000,Any,Bungalow,0,0,No
+320,Roysambu,Donholm,Apartment,2,1,31000,No,No,30000,Donholm,Any,2,0,No
+320,Thika Road,Donholm,Apartment,2,1,31000,No,No,30000,Donholm,Any,1,1,Yes
+320,Roysambu,Donholm,Apartment,2,1,31000,No,Yes,35000,Donholm,Any,1,0,No
+323,Kasarani,Thika Road,Apartment,2,2,33000,No,No,40000,Thika Road,Any,3,0,No
+323,Thika Road,Thika Road,Apartment,2,2,33000,No,Yes,40000,Any,Any,2,1,Any
+325,Ruiru,Ruiru,Bungalow,2,1,32000,No,Yes,35000,Ruiru,Any,2,0,Any
+326,Kitengela,Donholm,Apartment,3,2,45000,No,No,55000,Donholm,Any,3,0,Any
+330,Karen,Lang'ata,Apartment,1,1,35000,No,Yes,80000,Lang'ata,Apartment,0,0,Any
+330,Kasarani,Lang'ata,Apartment,1,1,35000,No,No,25000,Any,Maisonette,2,0,No
+331,South B,South C,Apartment,1,1,33000,No,No,85000,South C,Any,2,0,No
+331,South C,South C,Apartment,1,1,33000,No,No,40000,South C,Maisonette,1,1,No
+332,Kasarani,Thika Road,Maisonette,3,2,60000,No,Yes,60000,Thika Road,Apartment,0,0,No
+332,Thika Road,Thika Road,Maisonette,3,2,60000,No,No,55000,Any,Apartment,3,0,Yes
+333,Ruaka,Ruaka,Apartment,2,1,46000,No,No,25000,Any,Any,0,1,No
+333,Kileleshwa,Ruaka,Apartment,2,1,46000,No,Yes,140000,Any,Apartment,0,1,Any
+334,Roysambu,Roysambu,Apartment,3,3,42000,No,No,10000,Roysambu,Any,1,1,Any
+334,Ruaka,Roysambu,Apartment,3,3,42000,No,Yes,110000,Any,Any,3,0,No
+334,Rongai,Roysambu,Apartment,3,3,42000,No,No,10000,South B,Any,1,0,Any
+334,Kasarani,Roysambu,Apartment,3,3,42000,No,No,55000,Any,Bungalow,2,0,No
+334,Kilimani,Roysambu,Apartment,3,3,42000,No,No,125000,Kileleshwa,Apartment,0,0,Any
+335,Parklands,Rongai,Apartment,2,2,22000,No,Yes,45000,Rongai,Any,2,1,Any
+335,Rongai,Rongai,Apartment,2,2,22000,No,Yes,40000,Rongai,Any,2,0,No
+335,Rongai,Rongai,Apartment,2,2,22000,No,No,65000,Any,Apartment,4,4,No
+337,Embakasi,Donholm,Apartment,3,2,44000,No,Yes,45000,Any,Apartment,3,0,Any
+338,Ngong Road,Lang'ata,Apartment,2,2,54000,No,Yes,100000,Lang'ata,Apartment,2,0,No
+339,Kilimani,South C,Apartment,3,3,69000,No,No,75000,Any,Apartment,1,0,Yes
+340,South B,Ruiru,Apartment,1,1,11500,No,No,35000,Ruiru,Maisonette,2,2,Any
+340,Ruiru,Ruiru,Apartment,1,1,11500,No,Yes,20000,Ruiru,Maisonette,1,0,Any
+343,Ngong Road,South C,Apartment,4,4,103000,No,Yes,160000,South C,Any,3,0,Any
+346,South C,South B,Apartment,3,2,78000,Yes,Yes,105000,South B,Any,2,0,Any
+346,Westlands,South B,Apartment,3,2,78000,Yes,No,75000,Westlands,Any,2,1,No
+348,Lang'ata,Ruiru,Bungalow,3,3,57000,No,No,60000,Any,Maisonette,2,0,Any
+349,Ruaka,Lang'ata,Apartment,0,1,21000,No,No,20000,Any,Maisonette,0,1,No
+349,Ngong Road,Lang'ata,Apartment,0,1,21000,No,Yes,60000,Lang'ata,Any,0,1,No
+349,South B,Lang'ata,Apartment,0,1,21000,No,No,10000,Lang'ata,Townhouse,0,0,Any
+349,Donholm,Lang'ata,Apartment,0,1,21000,No,Yes,30000,Any,Townhouse,0,1,No
+349,Lang'ata,Lang'ata,Apartment,0,1,21000,No,Yes,50000,Any,Any,0,0,Any
+349,Ruaka,Lang'ata,Apartment,0,1,21000,No,No,20000,Any,Maisonette,0,1,Yes
+349,Kasarani,Lang'ata,Apartment,0,1,21000,No,No,40000,Any,Apartment,1,1,Any
+350,Lavington,Westlands,Apartment,2,2,104000,No,Yes,140000,Any,Any,0,0,No
+350,Syokimau,Westlands,Apartment,2,2,104000,No,No,55000,Any,Apartment,2,0,Any
+351,Ruaka,Kileleshwa,Apartment,3,3,99000,No,No,100000,Any,Any,3,0,Any
+351,Parklands,Kileleshwa,Apartment,3,3,99000,No,No,45000,Kileleshwa,Any,1,1,No
+351,South C,Kileleshwa,Apartment,3,3,99000,No,No,200000,Lang'ata,Any,3,2,Any
+351,Westlands,Kileleshwa,Apartment,3,3,99000,No,No,410000,Kileleshwa,Apartment,3,3,Any
+352,Syokimau,Kitengela,Apartment,4,4,36000,No,No,40000,South B,Townhouse,3,0,Any
+352,Kitengela,Kitengela,Apartment,4,4,36000,No,No,50000,Donholm,Any,4,0,Any
+353,Kitengela,Thika Road,Apartment,1,1,17500,No,Yes,20000,Any,Any,1,1,Any
+353,Ruiru,Thika Road,Apartment,1,1,17500,No,Yes,25000,Thika Road,Apartment,1,1,Any
+354,Ruaka,Kasarani,Apartment,4,3,56000,No,Yes,120000,Kasarani,Bungalow,3,3,Any
+355,Lavington,Kileleshwa,Apartment,3,2,130000,No,No,105000,Any,Any,2,1,Any
+355,Donholm,Kileleshwa,Apartment,3,2,130000,No,No,10000,Any,Apartment,1,0,Any
+355,Parklands,Kileleshwa,Apartment,3,2,130000,No,No,40000,Kileleshwa,Any,0,1,Any
+356,Embakasi,Parklands,Apartment,2,1,64000,No,No,25000,Any,Any,0,1,Any
+356,Westlands,Parklands,Apartment,2,1,64000,No,Yes,70000,Any,Apartment,2,0,Any
+356,Embakasi,Parklands,Apartment,2,1,64000,No,No,60000,Any,Apartment,2,1,No
+356,South C,Parklands,Apartment,2,1,64000,No,Yes,70000,Parklands,Any,0,0,Any
+356,Roysambu,Parklands,Apartment,2,1,64000,No,No,25000,Any,Any,1,1,Any
+357,Ruiru,Embakasi,Apartment,3,3,43000,No,No,10000,Embakasi,Any,1,1,Any
+357,South B,Embakasi,Apartment,3,3,43000,No,Yes,50000,Any,Any,1,0,Any
+358,Ruaka,Ruaka,Apartment,1,1,24000,No,Yes,30000,Ruaka,Any,0,0,No
+359,Ngong Road,Rongai,Maisonette,3,2,37000,No,No,35000,Any,Any,0,1,Any
+359,South C,Rongai,Maisonette,3,2,37000,No,No,95000,Rongai,Apartment,2,0,Any
+360,Karen,Kileleshwa,Apartment,2,1,110000,No,No,150000,Kileleshwa,Apartment,2,2,Yes
+360,Kilimani,Kileleshwa,Apartment,2,1,110000,No,No,120000,Kileleshwa,Apartment,2,2,Yes
+361,Syokimau,Ruaka,Apartment,2,2,36000,No,No,40000,Ruaka,Apartment,3,0,Any
+362,South B,Westlands,Apartment,0,1,43000,No,No,40000,Westlands,Apartment,0,1,Any
+362,Lavington,Westlands,Apartment,0,1,43000,No,Yes,50000,Westlands,Apartment,0,0,No
+362,Ruaka,Westlands,Apartment,0,1,43000,No,No,40000,Any,Apartment,0,1,Any
+362,Ruaka,Westlands,Apartment,0,1,43000,No,Yes,75000,Any,Apartment,0,0,Any
+362,Parklands,Westlands,Apartment,0,1,43000,No,No,50000,Westlands,Apartment,0,1,No
+362,Embakasi,Westlands,Apartment,0,1,43000,No,No,25000,Syokimau,Apartment,2,0,Any
+362,South C,Westlands,Apartment,0,1,43000,No,Yes,45000,Westlands,Any,0,0,Any
+363,Kitengela,Embakasi,Apartment,2,1,24000,No,Yes,35000,Embakasi,Apartment,2,2,Any
+364,Lavington,Kilimani,Apartment,2,2,88000,No,Yes,115000,Any,Any,2,1,No
+364,Parklands,Kilimani,Apartment,2,2,88000,No,No,80000,Kilimani,Apartment,3,0,Yes
+364,Ngong Road,Kilimani,Apartment,2,2,88000,No,No,25000,Kilimani,Any,1,0,Yes
+366,South B,Embakasi,Apartment,3,3,42000,No,Yes,60000,Any,Apartment,2,1,Any
+367,Ruaka,Kitengela,Apartment,1,1,10500,No,Yes,40000,Any,Apartment,0,1,Any
+368,Syokimau,Kitengela,Apartment,2,1,19000,No,No,30000,Kitengela,Apartment,4,0,No
+370,Donholm,Embakasi,Apartment,2,2,25000,No,Yes,25000,Any,Any,2,0,Any
+370,Embakasi,Embakasi,Apartment,2,2,25000,No,Yes,25000,Any,Apartment,2,2,Any
+371,Karen,Karen,Bungalow,3,3,155000,No,No,50000,Any,Townhouse,2,0,Any
+372,Thika Road,Ruiru,Apartment,1,1,14500,No,Yes,20000,Ruiru,Apartment,1,0,Any
+373,Roysambu,Parklands,Townhouse,5,5,204000,No,No,20000,Parklands,Apartment,0,1,Any
+373,Thika Road,Parklands,Townhouse,5,5,204000,No,No,30000,Parklands,Maisonette,2,2,Any
+374,Rongai,Lavington,Bungalow,3,3,233000,No,No,45000,South C,Any,3,3,Any
+374,Ruaka,Lavington,Bungalow,3,3,233000,No,No,15000,Any,Any,0,1,Any
+375,Kitengela,Syokimau,Bungalow,5,6,119000,No,No,35000,Syokimau,Townhouse,4,0,Any
+376,Embakasi,Embakasi,Apartment,2,1,26000,No,No,20000,Any,Apartment,0,1,Any
+376,Ruiru,Embakasi,Apartment,2,1,26000,No,No,25000,Any,Townhouse,2,0,Any
+376,Ngong Road,Embakasi,Apartment,2,1,26000,No,Yes,50000,Any,Any,1,0,Any
+378,Embakasi,Embakasi,Apartment,2,1,25000,No,Yes,25000,Any,Any,1,0,Any
+379,Lang'ata,Kitengela,Apartment,1,1,13500,No,Yes,40000,Kitengela,Any,0,1,No
+379,Kitengela,Kitengela,Apartment,1,1,13500,No,Yes,15000,Any,Apartment,0,0,Any
+380,Lavington,Lavington,Apartment,0,1,53000,Yes,Yes,75000,Lavington,Apartment,0,0,Any
+380,Karen,Lavington,Apartment,0,1,53000,Yes,Yes,55000,Lavington,Apartment,0,1,Any
+380,Lang'ata,Lavington,Apartment,0,1,53000,Yes,Yes,55000,Lavington,Any,0,1,Yes
+380,Kileleshwa,Lavington,Apartment,0,1,53000,Yes,No,105000,Ngong Road,Apartment,0,1,Any
+380,Kileleshwa,Lavington,Apartment,0,1,53000,Yes,Yes,65000,Lavington,Apartment,0,0,Any
+380,Ruiru,Lavington,Apartment,0,1,53000,Yes,No,35000,Any,Maisonette,2,0,Any
+380,Lang'ata,Lavington,Apartment,0,1,53000,Yes,Yes,70000,Lavington,Apartment,0,0,Any
+381,Thika Road,Thika Road,Apartment,1,1,23000,No,No,10000,Any,Apartment,1,0,No
+381,Rongai,Thika Road,Apartment,1,1,23000,No,No,40000,Ngong Road,Any,3,2,Any
+381,Thika Road,Thika Road,Apartment,1,1,23000,No,No,15000,Ruiru,Townhouse,0,1,Any
+381,Karen,Thika Road,Apartment,1,1,23000,No,No,85000,Thika Road,Any,2,0,Any
+382,Lavington,Kilimani,Apartment,0,1,35000,No,Yes,70000,Kilimani,Apartment,0,1,Any
+382,Lang'ata,Kilimani,Apartment,0,1,35000,No,No,20000,Kilimani,Any,0,0,Yes
+382,Lang'ata,Kilimani,Apartment,0,1,35000,No,No,35000,Kilimani,Any,2,1,No
+382,South B,Kilimani,Apartment,0,1,35000,No,No,45000,Any,Maisonette,3,3,No
+384,Karen,Rongai,Maisonette,4,4,43000,No,No,255000,Any,Apartment,4,0,Any
+386,Embakasi,Roysambu,Apartment,2,1,29000,No,No,35000,Any,Any,4,3,Any
+386,Ngong Road,Roysambu,Apartment,2,1,29000,No,Yes,50000,Any,Apartment,2,0,Any
+386,South C,Roysambu,Apartment,2,1,29000,No,No,40000,Any,Townhouse,0,0,Any
+386,Lang'ata,Roysambu,Apartment,2,1,29000,No,Yes,70000,Roysambu,Any,1,1,Any
+387,Kasarani,Kilimani,Apartment,3,3,139000,No,No,50000,Any,Any,3,3,Any
+387,Lang'ata,Kilimani,Apartment,3,3,139000,No,No,60000,Kilimani,Maisonette,2,0,Any
+387,Donholm,Kilimani,Apartment,3,3,139000,No,No,10000,South C,Maisonette,0,0,Yes
+387,Embakasi,Kilimani,Apartment,3,3,139000,No,No,10000,Any,Apartment,0,0,No
+387,Kilimani,Kilimani,Apartment,3,3,139000,No,No,75000,Kilimani,Any,1,1,No
+388,Kasarani,Thika Road,Apartment,2,2,39000,Yes,Yes,55000,Any,Apartment,2,0,Any
+389,Roysambu,Ruiru,Apartment,2,1,21000,No,Yes,30000,Ruiru,Any,2,2,No
+389,Kitengela,Ruiru,Apartment,2,1,21000,No,No,10000,Any,Apartment,1,1,Any
+391,Rongai,Kilimani,Apartment,3,3,112000,No,No,20000,Any,Any,0,1,Any
+391,Westlands,Kilimani,Apartment,3,3,112000,No,No,200000,Kilimani,Apartment,3,0,Any
+391,Kitengela,Kilimani,Apartment,3,3,112000,No,No,20000,Any,Any,0,0,Any
+391,Kileleshwa,Kilimani,Apartment,3,3,112000,No,Yes,175000,Any,Apartment,3,2,Any
+392,Kitengela,Kitengela,Maisonette,3,4,25000,No,Yes,25000,Any,Any,0,0,No
+393,South C,South B,Apartment,1,1,24000,No,No,25000,South B,Townhouse,0,1,No
+393,South C,South B,Apartment,1,1,24000,No,Yes,30000,Any,Apartment,1,1,No
+394,Embakasi,Embakasi,Apartment,3,3,31000,No,Yes,50000,Any,Apartment,2,2,Any
+394,Donholm,Embakasi,Apartment,3,3,31000,No,No,30000,Any,Maisonette,3,2,Any
+395,Karen,South B,Townhouse,4,4,93000,No,No,130000,Any,Any,3,0,No
+395,Lavington,South B,Townhouse,4,4,93000,No,Yes,360000,Any,Apartment,2,1,Any
+395,South B,South B,Townhouse,4,4,93000,No,No,95000,South B,Any,4,4,Any
+397,Embakasi,South B,Apartment,1,1,23000,No,No,25000,South B,Apartment,1,1,Any
+397,Thika Road,South B,Apartment,1,1,23000,No,No,25000,Any,Maisonette,0,1,Any
+397,Kasarani,South B,Apartment,1,1,23000,No,No,15000,South B,Any,1,0,Any
+398,Westlands,Westlands,Apartment,4,3,225000,Yes,Yes,370000,Westlands,Apartment,4,3,Any
+399,Lang'ata,Ngong Road,Apartment,0,1,24000,No,No,65000,Any,Bungalow,2,1,Any
+399,Ngong Road,Ngong Road,Apartment,0,1,24000,No,No,35000,Any,Any,0,0,Any
+399,Ngong Road,Ngong Road,Apartment,0,1,24000,No,No,25000,Ngong Road,Any,0,1,Any
+400,Lavington,Ngong Road,Apartment,1,1,40000,No,Yes,80000,Any,Any,0,0,Any
+400,Rongai,Ngong Road,Apartment,1,1,40000,No,No,15000,Any,Maisonette,2,2,Any
+402,Thika Road,Roysambu,Apartment,1,1,16500,No,No,20000,Any,Maisonette,1,1,Any
+402,Kitengela,Roysambu,Apartment,1,1,16500,No,No,15000,Any,Townhouse,1,1,Any
+402,Kilimani,Roysambu,Apartment,1,1,16500,No,Yes,120000,Roysambu,Townhouse,2,0,No
+404,Karen,Ngong Road,Apartment,1,1,62000,Yes,No,75000,Any,Apartment,0,1,Yes
+405,Syokimau,Embakasi,Apartment,2,2,39000,Yes,Yes,45000,Embakasi,Apartment,2,1,Yes
+406,Kilimani,Westlands,Apartment,2,2,107000,No,No,45000,Westlands,Any,0,1,No
+406,South C,Westlands,Apartment,2,2,107000,No,Yes,40000,Westlands,Apartment,1,0,No
+408,Lang'ata,Rongai,Apartment,3,2,33000,No,No,70000,Embakasi,Any,2,0,Any
+409,Kilimani,Kitengela,Maisonette,3,3,34000,No,No,175000,Any,Apartment,3,3,Any
+411,Roysambu,Donholm,Townhouse,3,3,61000,No,No,10000,Donholm,Apartment,0,0,Any
+411,Ruiru,Donholm,Townhouse,3,3,61000,No,No,20000,Any,Apartment,1,1,Any
+411,Westlands,Donholm,Townhouse,3,3,61000,No,Yes,165000,Donholm,Any,2,1,Yes
+411,Kilimani,Donholm,Townhouse,3,3,61000,No,Yes,85000,Donholm,Any,0,0,No
+412,Ruiru,Kasarani,Apartment,4,3,64000,No,No,65000,Kasarani,Townhouse,4,4,No
+412,Thika Road,Kasarani,Apartment,4,3,64000,No,No,30000,Any,Townhouse,0,0,Any
+412,Embakasi,Kasarani,Apartment,4,3,64000,No,No,30000,Any,Bungalow,4,4,Any
+412,Thika Road,Kasarani,Apartment,4,3,64000,No,No,110000,Kasarani,Apartment,4,4,Any
+413,Ngong Road,South B,Apartment,0,1,18000,No,No,100000,Any,Any,2,2,Any
+415,Donholm,South C,Apartment,3,3,85000,No,No,40000,Any,Apartment,1,0,Any
+415,South B,South C,Apartment,3,3,85000,No,No,40000,Parklands,Any,2,0,No
+416,Embakasi,Roysambu,Apartment,1,1,24000,Yes,No,25000,Roysambu,Any,2,1,Any
+417,Kileleshwa,Lavington,Townhouse,3,3,249000,No,No,75000,Lavington,Any,2,0,Yes
+417,Rongai,Lavington,Townhouse,3,3,249000,No,No,30000,Any,Apartment,3,0,Any
+417,Kilimani,Lavington,Townhouse,3,3,249000,No,No,35000,Any,Any,1,1,Any
+418,Kasarani,Ruiru,Apartment,2,1,19500,No,Yes,20000,Any,Any,1,0,No
+418,South B,Ruiru,Apartment,2,1,19500,No,No,95000,Ruiru,Apartment,4,0,Yes
+419,South C,South B,Apartment,1,1,24000,No,Yes,35000,Any,Any,0,1,Any
+419,South C,South B,Apartment,1,1,24000,No,Yes,40000,South B,Apartment,0,1,Any
+420,Karen,Lang'ata,Apartment,1,1,37000,No,Yes,50000,Lang'ata,Apartment,1,0,Any
+420,Embakasi,Lang'ata,Apartment,1,1,37000,No,No,40000,Karen,Any,2,0,Yes
+421,Kilimani,Kilimani,Apartment,3,2,108000,No,Yes,115000,Kilimani,Apartment,1,0,Yes
+421,Donholm,Kilimani,Apartment,3,2,108000,No,No,45000,Any,Any,3,3,Any
+422,Ruiru,Parklands,Townhouse,3,2,147000,No,No,25000,Roysambu,Apartment,2,2,Yes
+423,Ruiru,Donholm,Apartment,0,1,11000,No,No,20000,Donholm,Any,1,0,Any
+424,Ruaka,Karen,Apartment,0,1,50000,Yes,No,30000,Any,Any,0,0,Any
+424,Lavington,Karen,Apartment,0,1,50000,Yes,No,60000,Any,Bungalow,0,0,Any
+424,Westlands,Karen,Apartment,0,1,50000,Yes,Yes,70000,Karen,Apartment,0,0,Any
+426,Kilimani,Kilimani,Apartment,1,1,75000,Yes,No,70000,Kilimani,Bungalow,1,1,Any
+429,Roysambu,Donholm,Apartment,3,3,37000,No,No,35000,Donholm,Apartment,3,0,Any
+429,Parklands,Donholm,Apartment,3,3,37000,No,Yes,100000,Donholm,Apartment,3,2,Any
+429,Embakasi,Donholm,Apartment,3,3,37000,No,Yes,55000,Donholm,Any,3,0,Yes
+429,Ruiru,Donholm,Apartment,3,3,37000,No,No,10000,Donholm,Any,1,0,Any
+430,Ruiru,Thika Road,Apartment,4,3,57000,No,No,30000,Any,Maisonette,3,0,Any
+431,Kitengela,Donholm,Apartment,3,3,36000,No,Yes,65000,Any,Any,3,0,Any
+431,Ruaka,Donholm,Apartment,3,3,36000,No,No,35000,Any,Any,2,2,Any
+431,Lavington,Donholm,Apartment,3,3,36000,No,No,80000,Any,Any,1,1,Any
+432,Roysambu,Donholm,Apartment,1,1,19500,No,Yes,20000,Donholm,Any,0,0,No
+433,Kilimani,Ngong Road,Apartment,2,1,60000,No,No,55000,Any,Apartment,2,0,Any
+433,Karen,Ngong Road,Apartment,2,1,60000,No,Yes,65000,Ngong Road,Apartment,2,0,Any
+433,Roysambu,Ngong Road,Apartment,2,1,60000,No,No,20000,Any,Any,2,0,Any
+433,Lang'ata,Ngong Road,Apartment,2,1,60000,No,No,60000,Ngong Road,Any,2,2,No
+435,Rongai,Ruaka,Apartment,2,1,38000,No,No,10000,Any,Any,1,0,No
+435,Ngong Road,Ruaka,Apartment,2,1,38000,No,No,40000,Kileleshwa,Any,2,0,Yes
+436,Lang'ata,Karen,Maisonette,4,3,233000,No,No,120000,Any,Bungalow,4,4,Yes
+437,South B,South B,Apartment,1,1,30000,No,Yes,45000,Any,Any,0,1,Any
+437,South C,South B,Apartment,1,1,30000,No,No,50000,Any,Apartment,3,0,Yes
+437,Parklands,South B,Apartment,1,1,30000,No,No,85000,Any,Any,2,2,No
+438,Ruaka,Kitengela,Townhouse,4,3,76000,No,No,135000,Ruaka,Bungalow,4,0,Yes
+439,Ruiru,Roysambu,Apartment,0,1,12500,No,No,35000,Any,Bungalow,3,0,Any
+440,Kileleshwa,Lavington,Apartment,2,1,99000,No,Yes,105000,Lavington,Any,2,2,Any
+440,Kilimani,Lavington,Apartment,2,1,99000,No,Yes,105000,Any,Any,2,0,No
+440,Parklands,Lavington,Apartment,2,1,99000,No,No,105000,Syokimau,Any,2,0,Any
+440,Lavington,Lavington,Apartment,2,1,99000,No,No,90000,Any,Townhouse,2,2,Any
+440,Lang'ata,Lavington,Apartment,2,1,99000,No,Yes,105000,Lavington,Any,1,0,Any
+441,Kileleshwa,Ruaka,Maisonette,5,4,113000,No,No,205000,Any,Apartment,4,4,No
+441,Ngong Road,Ruaka,Maisonette,5,4,113000,No,No,195000,Any,Any,4,0,No
+442,Ruaka,Kasarani,Apartment,1,1,24000,No,Yes,25000,Any,Any,1,1,No
+446,Lavington,Karen,Apartment,2,1,80000,No,No,210000,Any,Townhouse,2,0,No
+448,Ruaka,Syokimau,Apartment,1,1,20000,No,Yes,50000,Syokimau,Any,1,1,No
+449,Thika Road,Roysambu,Apartment,2,1,28000,No,Yes,30000,Roysambu,Any,2,0,Any
+450,Karen,Karen,Apartment,1,1,64000,No,No,60000,Any,Apartment,1,1,Any
+451,Kilimani,Kilimani,Apartment,4,3,157000,No,No,170000,Kilimani,Apartment,4,4,No
+451,South C,Kilimani,Apartment,4,3,157000,No,No,85000,Kilimani,Apartment,3,0,No
+451,Lavington,Kilimani,Apartment,4,3,157000,No,No,155000,Kilimani,Apartment,4,4,No
+452,Kitengela,Syokimau,Apartment,2,2,39000,No,Yes,25000,Syokimau,Maisonette,2,1,Yes
+452,Embakasi,Syokimau,Apartment,2,2,39000,No,No,15000,Any,Apartment,2,1,No
+452,Syokimau,Syokimau,Apartment,2,2,39000,No,No,40000,Any,Bungalow,2,0,No
+454,Lavington,Kilimani,Apartment,3,3,112000,No,Yes,245000,Kilimani,Townhouse,3,0,Any
+454,Kileleshwa,Kilimani,Apartment,3,3,112000,No,No,130000,Kilimani,Bungalow,3,3,Any
+455,Kitengela,Embakasi,Apartment,3,3,48000,Yes,No,50000,Embakasi,Any,3,3,Any
+456,South C,Lang'ata,Townhouse,4,4,129000,No,No,65000,Lang'ata,Apartment,2,0,No
+456,Karen,Lang'ata,Townhouse,4,4,129000,No,Yes,175000,Lang'ata,Any,4,0,No
+458,Kilimani,Kileleshwa,Apartment,4,3,148000,No,No,170000,Kileleshwa,Apartment,4,4,No
+458,Kileleshwa,Kileleshwa,Apartment,4,3,148000,No,No,145000,Kileleshwa,Apartment,4,0,Yes
+458,Westlands,Kileleshwa,Apartment,4,3,148000,No,No,340000,Kileleshwa,Townhouse,4,3,Any
+458,Kilimani,Kileleshwa,Apartment,4,3,148000,No,Yes,390000,Any,Any,4,0,Any
+460,Roysambu,Kasarani,Apartment,3,3,50000,No,Yes,55000,Any,Apartment,2,2,No
+461,Embakasi,Syokimau,Apartment,2,1,36000,No,Yes,40000,Any,Any,2,0,Any
+462,Westlands,Kasarani,Apartment,3,3,47000,No,No,160000,Any,Apartment,3,3,Yes
+463,Kitengela,Kitengela,Apartment,1,1,14000,No,No,15000,Kitengela,Apartment,0,1,Any
+463,Syokimau,Kitengela,Apartment,1,1,14000,No,No,30000,Any,Townhouse,0,0,Yes
+464,Ruaka,Westlands,Apartment,3,3,182000,Yes,No,70000,Westlands,Apartment,2,0,Any
+465,Lavington,Kilimani,Apartment,1,1,47000,No,No,100000,Any,Any,0,1,No
+465,Ruaka,Kilimani,Apartment,1,1,47000,No,No,45000,Kilimani,Maisonette,1,1,No
+465,Kilimani,Kilimani,Apartment,1,1,47000,No,Yes,50000,Kilimani,Apartment,1,1,No
+465,Lang'ata,Kilimani,Apartment,1,1,47000,No,No,45000,Any,Any,1,1,Any
+465,Ruaka,Kilimani,Apartment,1,1,47000,No,No,45000,Kilimani,Apartment,1,0,Any
+465,Westlands,Kilimani,Apartment,1,1,47000,No,Yes,75000,Any,Apartment,0,1,Any
+466,Donholm,Embakasi,Apartment,2,1,25000,No,Yes,30000,Any,Apartment,2,2,Any
+469,Ngong Road,Ngong Road,Apartment,1,1,44000,No,Yes,70000,Ngong Road,Apartment,1,0,Any
+470,Ruaka,Kileleshwa,Apartment,3,2,160000,Yes,No,65000,Kileleshwa,Apartment,3,0,No
+470,Lang'ata,Kileleshwa,Apartment,3,2,160000,Yes,Yes,205000,Any,Any,3,0,Yes
+470,Kileleshwa,Kileleshwa,Apartment,3,2,160000,Yes,No,65000,Any,Apartment,3,2,No
+473,Westlands,Lavington,Apartment,2,2,117000,No,Yes,155000,Any,Any,2,1,No
+475,Ruaka,Ruaka,Apartment,1,1,19500,No,No,20000,Ruaka,Any,0,1,Any
+476,South C,South B,Apartment,3,2,69000,No,No,15000,South B,Any,1,0,No
+476,Kileleshwa,South B,Apartment,3,2,69000,No,No,135000,Any,Townhouse,3,0,No
+477,Karen,Parklands,Apartment,1,1,49000,No,No,65000,Any,Any,1,1,Any
+477,Parklands,Parklands,Apartment,1,1,49000,No,Yes,50000,Parklands,Apartment,1,0,Any
+477,South B,Parklands,Apartment,1,1,49000,No,No,35000,Parklands,Any,2,0,Any
+477,Ngong Road,Parklands,Apartment,1,1,49000,No,No,40000,Any,Any,2,1,Any
+478,Parklands,Westlands,Apartment,4,3,316000,Yes,No,85000,Any,Any,2,0,No
+478,South B,Westlands,Apartment,4,3,316000,Yes,No,150000,Any,Bungalow,4,3,Any
+478,Thika Road,Westlands,Apartment,4,3,316000,Yes,No,30000,Donholm,Any,1,0,Any
+481,Ruaka,Lavington,Townhouse,4,4,260000,No,No,40000,Any,Any,2,2,Any
+481,Rongai,Lavington,Townhouse,4,4,260000,No,No,15000,Karen,Any,0,0,Any
+481,Thika Road,Lavington,Townhouse,4,4,260000,No,No,25000,Any,Any,2,0,Any
+481,Lavington,Lavington,Townhouse,4,4,260000,No,No,95000,Lavington,Any,1,1,No
+483,Thika Road,Ruiru,Bungalow,3,3,51000,No,No,65000,Ruiru,Any,3,0,Any
+483,Ruiru,Ruiru,Bungalow,3,3,51000,No,No,55000,Kasarani,Apartment,3,0,Any
+484,Roysambu,Roysambu,Apartment,0,1,10000,No,Yes,15000,Roysambu,Any,0,0,No
+484,Thika Road,Roysambu,Apartment,0,1,10000,No,No,90000,Any,Any,4,4,Any
+485,Ruiru,Ruiru,Apartment,3,3,24000,No,No,25000,Rongai,Any,2,0,No
+485,Ruiru,Ruiru,Apartment,3,3,24000,No,No,20000,Any,Any,3,0,Any
+487,Ruaka,Parklands,Apartment,2,1,70000,No,No,35000,Parklands,Any,1,1,No
+487,Karen,Parklands,Apartment,2,1,70000,No,No,90000,Any,Maisonette,2,0,Any
+487,Ngong Road,Parklands,Apartment,2,1,70000,No,No,75000,Any,Bungalow,2,0,Any
+488,Ruiru,Kasarani,Apartment,2,1,25000,No,No,25000,Any,Any,2,0,Any
+488,Roysambu,Kasarani,Apartment,2,1,25000,No,No,25000,Kasarani,Townhouse,2,1,Any
+488,Thika Road,Kasarani,Apartment,2,1,25000,No,No,25000,Donholm,Any,2,0,No
+488,Embakasi,Kasarani,Apartment,2,1,25000,No,No,25000,Any,Any,2,0,No
+488,Thika Road,Kasarani,Apartment,2,1,25000,No,No,65000,Kasarani,Maisonette,3,0,No
+488,Roysambu,Kasarani,Apartment,2,1,25000,No,Yes,60000,Kasarani,Apartment,2,1,No
+489,Kitengela,Embakasi,Apartment,1,1,14500,No,No,15000,Embakasi,Apartment,0,0,Any
+490,South B,Thika Road,Apartment,2,2,34000,No,Yes,40000,Any,Any,2,0,No
+490,Ruiru,Thika Road,Apartment,2,2,34000,No,No,30000,Any,Apartment,3,0,Any
+491,Ruiru,Kasarani,Apartment,2,2,29000,No,No,35000,Any,Any,2,0,Yes
+491,Kilimani,Kasarani,Apartment,2,2,29000,No,No,140000,Ngong Road,Bungalow,2,0,Any
+492,Kasarani,Donholm,Apartment,2,1,26000,No,Yes,30000,Donholm,Apartment,2,0,Any
+492,South B,Donholm,Apartment,2,1,26000,No,No,40000,Donholm,Apartment,0,1,Yes
+492,Kilimani,Donholm,Apartment,2,1,26000,No,No,50000,Donholm,Any,2,0,Any
+492,Roysambu,Donholm,Apartment,2,1,26000,No,No,25000,Donholm,Any,1,0,Any
+493,Ruiru,Kasarani,Apartment,1,1,24000,No,No,25000,Kasarani,Apartment,0,1,Yes
+493,Thika Road,Kasarani,Apartment,1,1,24000,No,No,40000,Any,Apartment,3,3,Any
+493,Kasarani,Kasarani,Apartment,1,1,24000,No,No,25000,Kasarani,Townhouse,0,1,Any
+494,Kitengela,Kileleshwa,Apartment,2,1,68000,No,No,20000,Kitengela,Any,2,2,Any
+494,Parklands,Kileleshwa,Apartment,2,1,68000,No,No,70000,Kileleshwa,Any,2,0,Any
+494,Lang'ata,Kileleshwa,Apartment,2,1,68000,No,Yes,105000,Any,Apartment,2,1,Any
+494,Karen,Kileleshwa,Apartment,2,1,68000,No,No,150000,Any,Townhouse,3,0,Any
+494,Kitengela,Kileleshwa,Apartment,2,1,68000,No,No,15000,Any,Any,0,0,No
+495,Kasarani,Kasarani,Apartment,2,1,42000,Yes,No,45000,Kasarani,Any,2,0,Any
+496,Lavington,Roysambu,Apartment,2,2,35000,No,No,185000,Kilimani,Apartment,2,2,No
+497,Embakasi,Syokimau,Apartment,1,1,23000,No,No,20000,Syokimau,Any,2,1,No
+498,Kasarani,Thika Road,Apartment,0,1,11500,No,No,20000,Thika Road,Any,2,0,Any
+498,Embakasi,Thika Road,Apartment,0,1,11500,No,No,15000,Any,Apartment,0,1,Any
+498,Parklands,Thika Road,Apartment,0,1,11500,No,No,80000,Any,Any,2,2,No
+498,Kitengela,Thika Road,Apartment,0,1,11500,No,No,15000,Thika Road,Townhouse,0,0,Any
+498,Donholm,Thika Road,Apartment,0,1,11500,No,No,30000,Thika Road,Apartment,0,1,Yes
+500,Kasarani,Parklands,Apartment,1,1,67000,No,No,45000,Parklands,Any,2,1,Any
+500,Roysambu,Parklands,Apartment,1,1,67000,No,No,90000,Parklands,Apartment,4,0,No
+501,Embakasi,South C,Apartment,2,2,47000,No,No,60000,Embakasi,Bungalow,2,2,Any
+501,Lang'ata,South C,Apartment,2,2,47000,No,Yes,60000,Any,Apartment,1,0,Any
+501,South B,South C,Apartment,2,2,47000,No,No,55000,Any,Any,2,1,Any
+501,Thika Road,South C,Apartment,2,2,47000,No,No,50000,Any,Apartment,3,2,No
+503,Syokimau,Syokimau,Apartment,2,2,30000,No,No,105000,Syokimau,Apartment,3,3,No
+503,Syokimau,Syokimau,Apartment,2,2,30000,No,No,30000,Any,Bungalow,0,1,Yes
+505,Syokimau,Kitengela,Apartment,2,1,20000,No,Yes,30000,Kitengela,Any,1,1,No
+505,Embakasi,Kitengela,Apartment,2,1,20000,No,Yes,25000,Kitengela,Apartment,1,0,No
+505,Ruaka,Kitengela,Apartment,2,1,20000,No,No,40000,Any,Any,1,0,Yes
+507,Ngong Road,Ruaka,Apartment,2,2,39000,No,Yes,40000,Any,Apartment,0,1,Any
+508,Kilimani,Kilimani,Apartment,3,3,122000,No,No,60000,Kilimani,Any,2,1,Yes
+508,Ruaka,Kilimani,Apartment,3,3,122000,No,No,35000,Kilimani,Any,2,0,Any
+508,Kileleshwa,Kilimani,Apartment,3,3,122000,No,No,115000,Any,Townhouse,3,3,Any
+510,Ngong Road,Kilimani,Apartment,1,1,63000,No,No,60000,Any,Bungalow,2,0,Yes
+510,Donholm,Kilimani,Apartment,1,1,63000,No,No,30000,South C,Any,3,0,Any
+511,Ruiru,Kitengela,Apartment,2,2,23000,No,No,25000,Kitengela,Maisonette,1,0,No
+511,Syokimau,Kitengela,Apartment,2,2,23000,No,No,40000,Kitengela,Apartment,2,1,No
+511,Kitengela,Kitengela,Apartment,2,2,23000,No,No,15000,Any,Apartment,2,0,Any
+512,Kitengela,Kitengela,Apartment,1,1,14000,No,Yes,20000,Any,Any,1,1,Yes
+512,Kitengela,Kitengela,Apartment,1,1,14000,No,No,20000,South B,Any,3,2,Any
+512,Kitengela,Kitengela,Apartment,1,1,14000,No,No,20000,South B,Any,0,1,Any
+512,Kitengela,Kitengela,Apartment,1,1,14000,No,Yes,15000,Any,Apartment,1,0,Yes
+515,Ruaka,Roysambu,Apartment,2,2,30000,No,No,30000,Ruaka,Any,2,0,Any
+515,Kasarani,Roysambu,Apartment,2,2,30000,No,Yes,70000,Roysambu,Any,2,1,Any
+515,Syokimau,Roysambu,Apartment,2,2,30000,No,No,35000,South C,Apartment,2,0,No
+515,Thika Road,Roysambu,Apartment,2,2,30000,No,Yes,45000,Roysambu,Any,2,0,Any
+516,Ruiru,Donholm,Apartment,2,2,30000,No,No,35000,Any,Any,2,0,Yes
+516,Ngong Road,Donholm,Apartment,2,2,30000,No,No,85000,Any,Maisonette,2,1,Yes
+516,Kilimani,Donholm,Apartment,2,2,30000,No,Yes,85000,Any,Apartment,0,0,Any
+516,Karen,Donholm,Apartment,2,2,30000,No,Yes,90000,Donholm,Apartment,2,2,Any
+517,Kitengela,Rongai,Apartment,3,2,32000,No,No,20000,Embakasi,Any,0,0,Yes
+517,Kileleshwa,Rongai,Apartment,3,2,32000,No,No,130000,Rongai,Any,4,4,Any
+517,Rongai,Rongai,Apartment,3,2,32000,No,No,10000,Any,Any,0,1,No
+518,Westlands,Kileleshwa,Apartment,1,1,87000,Yes,Yes,95000,Any,Any,0,0,No
+519,Rongai,Kileleshwa,Apartment,3,2,148000,No,No,20000,Any,Apartment,0,0,Any
+519,Kileleshwa,Kileleshwa,Apartment,3,2,148000,No,No,165000,Kileleshwa,Any,3,3,Any
+520,Westlands,Lang'ata,Apartment,2,2,58000,No,Yes,105000,Any,Any,0,0,Any
+520,Karen,Lang'ata,Apartment,2,2,58000,No,Yes,100000,Any,Any,0,0,Any
+522,Ruaka,Westlands,Apartment,1,1,58000,No,No,55000,Westlands,Maisonette,1,0,No
+522,Ruaka,Westlands,Apartment,1,1,58000,No,No,55000,Westlands,Any,1,0,Yes
+523,Kilimani,Westlands,Apartment,3,3,152000,No,No,160000,Westlands,Apartment,4,0,No
+524,South C,South B,Apartment,1,1,33000,No,Yes,40000,Any,Any,1,0,Any
+525,Embakasi,Syokimau,Townhouse,5,4,109000,No,No,25000,Syokimau,Apartment,3,3,No
+527,Thika Road,Kasarani,Apartment,2,2,33000,No,No,30000,Kasarani,Apartment,2,2,Any
+527,Kasarani,Kasarani,Apartment,2,2,33000,No,No,30000,Any,Apartment,2,0,No
+528,Lang'ata,Rongai,Apartment,2,2,19500,No,Yes,40000,Any,Any,1,0,Any
+528,Thika Road,Rongai,Apartment,2,2,19500,No,No,20000,Any,Any,2,0,No
+528,Rongai,Rongai,Apartment,2,2,19500,No,No,35000,Any,Townhouse,0,1,No
+530,Kitengela,Thika Road,Apartment,3,3,42000,No,No,25000,Any,Any,0,1,No
+530,Thika Road,Thika Road,Apartment,3,3,42000,No,Yes,55000,Any,Apartment,0,0,Any
+531,Kileleshwa,Kileleshwa,Apartment,3,3,118000,No,No,115000,Any,Any,2,2,No
+532,South C,Syokimau,Apartment,2,2,33000,No,No,50000,Syokimau,Maisonette,2,1,Any
+534,Ruaka,Lavington,Bungalow,2,2,164000,No,No,90000,Lavington,Any,3,0,Any
+535,South B,Thika Road,Apartment,2,1,32000,No,No,35000,Any,Any,2,0,No
+535,Roysambu,Thika Road,Apartment,2,1,32000,No,No,45000,Roysambu,Any,4,0,No
+535,Ngong Road,Thika Road,Apartment,2,1,32000,No,No,45000,Any,Apartment,0,1,Any
+536,Rongai,South B,Apartment,3,3,56000,No,No,10000,Any,Apartment,0,0,Any
+537,Ngong Road,Lang'ata,Townhouse,3,3,131000,No,No,85000,Any,Any,4,0,Any
+537,Westlands,Lang'ata,Townhouse,3,3,131000,No,No,120000,Parklands,Maisonette,3,0,Any
+538,Roysambu,Roysambu,Apartment,1,1,16000,No,Yes,20000,Any,Any,0,0,Any
+538,Thika Road,Roysambu,Apartment,1,1,16000,No,Yes,20000,Any,Any,1,0,No
+538,Ruiru,Roysambu,Apartment,1,1,16000,No,No,15000,Roysambu,Townhouse,1,1,Any
+538,Ruiru,Roysambu,Apartment,1,1,16000,No,No,15000,Roysambu,Any,1,0,Any
+539,Ruiru,Ruiru,Apartment,3,2,35000,No,Yes,25000,Any,Apartment,3,3,No
+540,Kitengela,Kitengela,Townhouse,3,3,38000,No,No,15000,Any,Apartment,0,0,Any
+541,Embakasi,Ngong Road,Apartment,3,3,103000,No,No,20000,Kileleshwa,Any,0,1,Any
+541,Kilimani,Ngong Road,Apartment,3,3,103000,No,No,140000,Ngong Road,Townhouse,2,1,No
+542,Rongai,South C,Apartment,1,1,43000,No,No,10000,Any,Any,1,1,Yes
+542,Roysambu,South C,Apartment,1,1,43000,No,No,45000,Ruaka,Any,2,1,Yes
+544,Kileleshwa,Kitengela,Apartment,4,3,45000,Yes,No,130000,Kitengela,Apartment,4,4,Any
+544,Kitengela,Kitengela,Apartment,4,3,45000,Yes,No,20000,Any,Apartment,3,0,No
+544,Roysambu,Kitengela,Apartment,4,3,45000,Yes,Yes,105000,Kitengela,Any,4,0,Any
+545,South B,South C,Apartment,1,1,31000,No,No,30000,Any,Any,0,1,Any
+545,Rongai,South C,Apartment,1,1,31000,No,No,30000,Any,Any,2,0,No
+547,Westlands,Westlands,Apartment,1,1,85000,No,No,170000,Any,Any,2,1,Yes
+548,Syokimau,Lavington,Maisonette,3,3,212000,No,No,25000,Lavington,Any,2,2,Any
+549,Lavington,Ruaka,Apartment,3,3,65000,No,Yes,185000,Ruaka,Apartment,3,2,Any
+549,South B,Ruaka,Apartment,3,3,65000,No,Yes,65000,Any,Apartment,3,2,Any
+551,Parklands,Syokimau,Maisonette,4,3,82000,No,No,40000,Kileleshwa,Any,3,2,Any
+551,South B,Syokimau,Maisonette,4,3,82000,No,No,75000,Any,Apartment,4,4,No
+553,Ruaka,Donholm,Apartment,1,1,21000,No,No,20000,Any,Apartment,2,1,Any
+555,South C,Thika Road,Apartment,3,2,40000,No,No,55000,Any,Apartment,0,1,Any
+557,Lang'ata,Ruaka,Apartment,2,1,41000,No,No,155000,Any,Maisonette,3,2,Any
+557,Ruaka,Ruaka,Apartment,2,1,41000,No,Yes,50000,Any,Any,0,1,Any
+558,Kasarani,Roysambu,Apartment,2,2,35000,No,Yes,35000,Roysambu,Apartment,2,2,Any
+559,South C,Syokimau,Apartment,3,2,48000,No,No,200000,Parklands,Any,3,2,Yes
+559,Syokimau,Syokimau,Apartment,3,2,48000,No,Yes,60000,Syokimau,Apartment,3,2,Any
+559,Donholm,Syokimau,Apartment,3,2,48000,No,Yes,85000,Syokimau,Apartment,3,2,Any
+560,Kitengela,Kitengela,Maisonette,3,3,49000,No,No,45000,Kitengela,Apartment,2,0,Any
+561,South C,Kilimani,Apartment,2,1,89000,Yes,Yes,30000,South C,Townhouse,3,3,Any
+561,Rongai,Kilimani,Apartment,2,1,89000,Yes,No,10000,Kilimani,Any,0,0,Any
+562,Roysambu,Parklands,Apartment,1,1,48000,No,No,15000,Parklands,Apartment,0,0,Any
+562,Kasarani,Parklands,Apartment,1,1,48000,No,No,45000,Parklands,Apartment,0,0,Any
+562,Kilimani,Parklands,Apartment,1,1,48000,No,Yes,125000,Any,Apartment,0,0,No
+562,Parklands,Parklands,Apartment,1,1,48000,No,Yes,55000,Parklands,Maisonette,1,1,Any
+562,Karen,Parklands,Apartment,1,1,48000,No,No,50000,Any,Townhouse,0,1,No
+562,South C,Parklands,Apartment,1,1,48000,No,No,50000,Parklands,Townhouse,1,0,Yes
+562,Westlands,Parklands,Apartment,1,1,48000,No,No,45000,Parklands,Any,1,0,Any
+563,Donholm,Kasarani,Apartment,2,1,34000,Yes,Yes,40000,Any,Apartment,2,0,Yes
+563,Donholm,Kasarani,Apartment,2,1,34000,Yes,No,50000,South B,Any,2,0,Any
+563,Kasarani,Kasarani,Apartment,2,1,34000,Yes,Yes,40000,Kasarani,Any,2,0,Any
+563,Ruiru,Kasarani,Apartment,2,1,34000,Yes,No,40000,Any,Apartment,2,0,Any
+564,Lavington,Kilimani,Apartment,2,1,88000,No,Yes,105000,Lavington,Bungalow,2,2,No
+564,Kasarani,Kilimani,Apartment,2,1,88000,No,No,35000,Any,Apartment,2,1,No
+564,Parklands,Kilimani,Apartment,2,1,88000,No,No,115000,Kilimani,Apartment,2,0,No
+565,Embakasi,Embakasi,Apartment,0,1,8000,No,No,25000,Donholm,Bungalow,3,0,Any
+565,Embakasi,Embakasi,Apartment,0,1,8000,No,Yes,10000,Any,Any,0,0,No
+566,Embakasi,Syokimau,Apartment,1,1,18500,No,No,20000,Syokimau,Any,0,1,Any
+566,Donholm,Syokimau,Apartment,1,1,18500,No,Yes,20000,Any,Any,0,1,Any
+566,Syokimau,Syokimau,Apartment,1,1,18500,No,No,20000,Syokimau,Townhouse,0,0,No
+567,Ngong Road,Lang'ata,Apartment,2,2,59000,No,Yes,80000,Lang'ata,Any,2,1,Any
+567,Kilimani,Lang'ata,Apartment,2,2,59000,No,Yes,80000,Any,Apartment,2,2,Any
+568,Embakasi,South B,Apartment,2,1,45000,No,No,20000,Any,Any,2,1,Any
+569,Kitengela,Ruaka,Apartment,2,2,37000,No,No,15000,Ruaka,Bungalow,1,1,Any
+570,Kileleshwa,Embakasi,Apartment,1,1,16500,No,Yes,50000,Embakasi,Any,1,1,No
+572,Roysambu,South C,Maisonette,4,4,114000,No,No,15000,Any,Any,1,0,Any
+572,Donholm,South C,Maisonette,4,4,114000,No,No,45000,South C,Maisonette,3,0,Any
+573,South B,Donholm,Apartment,2,1,27000,No,No,25000,Donholm,Any,2,0,Any
+573,Donholm,Donholm,Apartment,2,1,27000,No,No,20000,Donholm,Any,2,1,No
+574,Karen,Kasarani,Apartment,2,2,32000,No,No,85000,Any,Any,2,0,No
+574,Thika Road,Kasarani,Apartment,2,2,32000,No,No,50000,Kasarani,Townhouse,0,0,Any
+574,Kasarani,Kasarani,Apartment,2,2,32000,No,Yes,55000,Any,Any,2,0,Any
+574,Donholm,Kasarani,Apartment,2,2,32000,No,No,35000,Kasarani,Bungalow,2,0,Yes
+575,Roysambu,Lavington,Townhouse,4,3,365000,Yes,No,40000,Any,Townhouse,2,2,No
+575,Ngong Road,Lavington,Townhouse,4,3,365000,Yes,No,30000,Any,Bungalow,0,1,No
+576,South C,Rongai,Apartment,2,1,22000,No,No,25000,Any,Any,0,1,No
+577,Westlands,Westlands,Apartment,2,1,122000,No,Yes,130000,Westlands,Any,2,1,Any
+578,Roysambu,Kasarani,Apartment,3,2,46000,No,No,40000,Any,Any,4,0,Any
+578,Lavington,Kasarani,Apartment,3,2,46000,No,No,130000,Any,Any,0,0,Any
+578,Thika Road,Kasarani,Apartment,3,2,46000,No,No,30000,Kasarani,Apartment,1,0,Any
+578,Lang'ata,Kasarani,Apartment,3,2,46000,No,No,45000,Kasarani,Any,0,1,Any
+581,Embakasi,Embakasi,Apartment,4,4,48000,No,No,35000,Embakasi,Any,2,0,Any
+581,Syokimau,Embakasi,Apartment,4,4,48000,No,Yes,75000,Any,Any,4,4,No
+581,Kitengela,Embakasi,Apartment,4,4,48000,No,No,100000,Embakasi,Townhouse,4,0,Any
+582,South B,Ruaka,Apartment,3,3,51000,No,No,65000,Any,Any,3,0,Any
+583,Kasarani,Rongai,Apartment,2,1,22000,No,No,20000,Any,Maisonette,0,0,Yes
+583,Rongai,Rongai,Apartment,2,1,22000,No,No,20000,Rongai,Maisonette,2,0,Any
+583,Rongai,Rongai,Apartment,2,1,22000,No,Yes,40000,Any,Any,1,0,Any
+584,Ruiru,Thika Road,Apartment,0,1,15500,No,Yes,35000,Thika Road,Any,0,0,No
+584,Kasarani,Thika Road,Apartment,0,1,15500,No,Yes,30000,Thika Road,Any,0,0,Any
+585,Ruiru,Ruiru,Apartment,1,1,13000,No,No,30000,Any,Any,2,0,No
+586,Karen,Karen,Townhouse,4,4,235000,No,No,230000,Any,Any,2,0,Yes
+587,Syokimau,Lavington,Apartment,2,2,88000,No,No,40000,Any,Any,2,2,No
+587,Lang'ata,Lavington,Apartment,2,2,88000,No,No,180000,Lavington,Apartment,4,0,Any
+587,Lavington,Lavington,Apartment,2,2,88000,No,Yes,105000,Any,Any,1,0,Any
+587,Lavington,Lavington,Apartment,2,2,88000,No,Yes,180000,Lavington,Any,2,1,Any
+587,Kilimani,Lavington,Apartment,2,2,88000,No,No,110000,Any,Any,2,0,Any
+587,Parklands,Lavington,Apartment,2,2,88000,No,No,110000,Lavington,Townhouse,2,1,Any
+587,Kasarani,Lavington,Apartment,2,2,88000,No,No,25000,Any,Any,0,0,Any
+587,Kileleshwa,Lavington,Apartment,2,2,88000,No,No,110000,Any,Any,2,1,Yes
+587,Parklands,Lavington,Apartment,2,2,88000,No,Yes,100000,Lavington,Any,1,1,No
+587,Lavington,Lavington,Apartment,2,2,88000,No,No,85000,Lavington,Any,0,0,Any
+587,Kileleshwa,Lavington,Apartment,2,2,88000,No,No,85000,Kileleshwa,Apartment,2,1,Any
+587,Westlands,Lavington,Apartment,2,2,88000,No,Yes,95000,Any,Apartment,2,0,Any
+587,Parklands,Lavington,Apartment,2,2,88000,No,No,85000,Lavington,Maisonette,1,0,Any
+587,Westlands,Lavington,Apartment,2,2,88000,No,No,55000,Lavington,Townhouse,1,1,Yes
+588,Roysambu,Rongai,Apartment,0,1,9000,No,No,25000,Any,Any,0,1,Any
+588,Ruiru,Rongai,Apartment,0,1,9000,No,No,10000,Any,Any,0,0,Yes
+590,Karen,Lang'ata,Apartment,3,2,80000,No,No,75000,Lang'ata,Apartment,2,0,Any
+591,Donholm,Syokimau,Maisonette,3,4,58000,No,No,55000,Syokimau,Townhouse,3,3,No
+592,Karen,Karen,Apartment,0,1,48000,Yes,Yes,50000,Any,Apartment,0,0,No
+593,Lang'ata,Westlands,Townhouse,3,3,201000,No,No,60000,Any,Townhouse,2,2,Any
+594,Parklands,Donholm,Apartment,1,1,21000,No,Yes,80000,Any,Apartment,0,1,No
+595,Ruaka,Ruaka,Apartment,1,1,26000,No,No,25000,Any,Any,0,0,Any
+595,Kileleshwa,Ruaka,Apartment,1,1,26000,No,Yes,55000,Ruaka,Any,1,1,Any
+596,Donholm,South B,Apartment,2,2,42000,No,No,65000,Any,Any,4,4,No
+596,Ruaka,South B,Apartment,2,2,42000,No,No,35000,Any,Townhouse,1,0,Any
+596,Embakasi,South B,Apartment,2,2,42000,No,No,30000,Any,Apartment,2,0,Any
+596,Syokimau,South B,Apartment,2,2,42000,No,No,35000,South B,Any,1,0,Any
+597,Rongai,Lang'ata,Maisonette,3,2,124000,No,No,10000,Lang'ata,Apartment,0,0,Any
+597,Karen,Lang'ata,Maisonette,3,2,124000,No,No,155000,Lang'ata,Bungalow,2,0,Any
+598,Ngong Road,Lang'ata,Apartment,2,1,47000,No,Yes,65000,Any,Any,2,0,Any
+598,Karen,Lang'ata,Apartment,2,1,47000,No,Yes,120000,Lang'ata,Apartment,2,0,Any
+598,Lang'ata,Lang'ata,Apartment,2,1,47000,No,No,115000,Any,Bungalow,2,2,No
+598,Rongai,Lang'ata,Apartment,2,1,47000,No,No,35000,Lang'ata,Bungalow,2,2,No
+598,Rongai,Lang'ata,Apartment,2,1,47000,No,No,15000,Lang'ata,Any,2,0,Any
+600,Westlands,Donholm,Apartment,2,1,32000,No,No,75000,Donholm,Any,0,0,Yes
+600,Donholm,Donholm,Apartment,2,1,32000,No,No,10000,Any,Any,0,1,No
+600,Thika Road,Donholm,Apartment,2,1,32000,No,No,80000,Any,Bungalow,3,3,No
+602,Lang'ata,Roysambu,Apartment,0,1,11000,No,No,15000,Lavington,Any,0,1,No
+602,Ngong Road,Roysambu,Apartment,0,1,11000,No,No,30000,Roysambu,Townhouse,0,0,Yes
+602,Roysambu,Roysambu,Apartment,0,1,11000,No,No,15000,Roysambu,Bungalow,0,1,No
+602,Ruiru,Roysambu,Apartment,0,1,11000,No,No,10000,Any,Any,0,1,No
+602,Kasarani,Roysambu,Apartment,0,1,11000,No,No,50000,Roysambu,Maisonette,0,0,No
+603,Thika Road,Donholm,Apartment,3,2,43000,No,No,40000,Donholm,Bungalow,2,1,Yes
+603,Thika Road,Donholm,Apartment,3,2,43000,No,Yes,75000,Donholm,Any,3,0,Any
+604,Ruiru,Donholm,Apartment,3,2,39000,No,No,50000,Donholm,Any,3,2,Any
+604,Kitengela,Donholm,Apartment,3,2,39000,No,Yes,45000,Any,Bungalow,3,2,No
+604,Thika Road,Donholm,Apartment,3,2,39000,No,Yes,45000,Donholm,Apartment,2,2,Any
+604,Embakasi,Donholm,Apartment,3,2,39000,No,No,10000,Any,Any,1,0,Yes
+605,Ngong Road,Kileleshwa,Apartment,2,1,91000,No,No,35000,Any,Any,1,0,No
+605,Kilimani,Kileleshwa,Apartment,2,1,91000,No,Yes,105000,Kileleshwa,Any,2,2,Yes
+605,Westlands,Kileleshwa,Apartment,2,1,91000,No,Yes,165000,Any,Any,1,0,Any
+605,Ruaka,Kileleshwa,Apartment,2,1,91000,No,No,145000,Any,Apartment,3,3,Any
+605,Lavington,Kileleshwa,Apartment,2,1,91000,No,No,210000,Any,Any,2,2,Any
+605,Kileleshwa,Kileleshwa,Apartment,2,1,91000,No,No,90000,Kileleshwa,Any,2,2,No
+606,Ruaka,Lavington,Apartment,3,2,165000,No,No,25000,Any,Any,0,0,Any
+607,Ngong Road,Parklands,Apartment,1,1,58000,No,No,95000,Kileleshwa,Any,2,0,Any
+607,Roysambu,Parklands,Apartment,1,1,58000,No,No,20000,Any,Bungalow,0,0,Yes
+609,Karen,Lang'ata,Apartment,3,3,73000,No,Yes,140000,Any,Any,3,2,Any
+609,Karen,Lang'ata,Apartment,3,3,73000,No,No,160000,Lang'ata,Bungalow,0,1,Any
+609,Rongai,Lang'ata,Apartment,3,3,73000,No,No,70000,Any,Any,4,4,No
+610,Donholm,Donholm,Apartment,3,3,49000,No,Yes,95000,Donholm,Any,3,3,No
+612,Lavington,Karen,Apartment,1,1,70000,No,No,30000,Karen,Apartment,1,0,Any
+613,Ngong Road,Karen,Apartment,3,2,132000,No,No,100000,Lang'ata,Any,3,2,No
+614,Ruiru,Roysambu,Apartment,3,2,61000,Yes,No,20000,Roysambu,Apartment,2,1,Any
+614,South B,Roysambu,Apartment,3,2,61000,Yes,No,40000,Any,Apartment,2,0,Any
+615,South C,Embakasi,Apartment,3,2,34000,No,Yes,80000,Any,Apartment,2,0,Any
+615,Ruiru,Embakasi,Apartment,3,2,34000,No,No,10000,Any,Maisonette,2,0,No
+615,Kitengela,Embakasi,Apartment,3,2,34000,No,No,45000,Embakasi,Any,3,3,Any
+617,Ruaka,Ruiru,Maisonette,4,4,50000,No,No,25000,Westlands,Any,1,0,Any
+618,Lavington,Ngong Road,Apartment,3,2,68000,No,No,85000,Ngong Road,Apartment,0,1,Yes
+618,Karen,Ngong Road,Apartment,3,2,68000,No,Yes,105000,Any,Any,0,0,Any
+618,Westlands,Ngong Road,Apartment,3,2,68000,No,Yes,200000,Any,Apartment,2,2,Any
+618,Kilimani,Ngong Road,Apartment,3,2,68000,No,Yes,105000,Any,Apartment,2,1,Any
+618,Kileleshwa,Ngong Road,Apartment,3,2,68000,No,Yes,155000,Ngong Road,Any,3,2,Any
+618,Lang'ata,Ngong Road,Apartment,3,2,68000,No,Yes,75000,Ngong Road,Any,2,1,Any
+618,Ruaka,Ngong Road,Apartment,3,2,68000,No,No,30000,Any,Any,2,2,Any
+620,Kilimani,Parklands,Apartment,4,3,132000,No,No,200000,Any,Any,4,0,Yes
+620,South C,Parklands,Apartment,4,3,132000,No,Yes,145000,Parklands,Any,3,0,Any
+620,Roysambu,Parklands,Apartment,4,3,132000,No,No,20000,Parklands,Maisonette,1,0,Any
+622,Syokimau,Donholm,Maisonette,3,2,50000,No,No,50000,Any,Apartment,3,0,Any
+622,Kilimani,Donholm,Maisonette,3,2,50000,No,Yes,120000,Any,Any,3,2,Any
+622,South B,Donholm,Maisonette,3,2,50000,No,No,60000,Donholm,Apartment,0,1,No
+623,Kileleshwa,Kilimani,Apartment,1,1,57000,No,Yes,85000,Kilimani,Any,1,0,Any
+624,Kasarani,South B,Apartment,1,1,30000,No,No,10000,Kasarani,Any,0,1,Any
+624,South C,South B,Apartment,1,1,30000,No,Yes,45000,South B,Any,0,0,No
+625,Lavington,Donholm,Apartment,1,1,18000,No,No,190000,Ngong Road,Any,0,0,Any
+625,Embakasi,Donholm,Apartment,1,1,18000,No,No,30000,Donholm,Apartment,2,0,No
+625,Embakasi,Donholm,Apartment,1,1,18000,No,No,25000,Donholm,Apartment,3,0,No
+625,Ruiru,Donholm,Apartment,1,1,18000,No,No,30000,Donholm,Any,3,2,Yes
+626,Westlands,South B,Apartment,3,2,56000,No,Yes,225000,Any,Any,3,0,No
+627,Embakasi,Embakasi,Apartment,3,3,37000,No,No,35000,Embakasi,Townhouse,4,3,Any
+628,Kitengela,Donholm,Apartment,2,1,36000,No,No,40000,Any,Apartment,2,0,Any
+630,Ngong Road,Parklands,Apartment,1,1,52000,Yes,Yes,65000,Any,Apartment,0,0,Any
+630,Ngong Road,Parklands,Apartment,1,1,52000,Yes,No,55000,Any,Bungalow,2,2,Any
+630,Roysambu,Parklands,Apartment,1,1,52000,Yes,No,40000,Parklands,Apartment,3,2,No
+632,Kasarani,Roysambu,Apartment,3,2,36000,No,No,40000,Thika Road,Bungalow,3,0,No
+633,Ruiru,Kasarani,Apartment,2,1,36000,No,Yes,40000,Any,Any,2,0,Any
+634,South C,Parklands,Apartment,0,1,35000,No,Yes,50000,Parklands,Apartment,0,1,No
+634,Embakasi,Parklands,Apartment,0,1,35000,No,No,15000,Any,Any,2,0,No
+634,Lavington,Parklands,Apartment,0,1,35000,No,No,80000,Any,Apartment,0,0,No
+634,Westlands,Parklands,Apartment,0,1,35000,No,No,110000,Parklands,Any,1,0,No
+635,Ngong Road,Ngong Road,Apartment,4,4,110000,No,No,100000,Ngong Road,Apartment,3,2,No
+635,Kilimani,Ngong Road,Apartment,4,4,110000,No,Yes,285000,Ngong Road,Apartment,4,3,Any
+635,Rongai,Ngong Road,Apartment,4,4,110000,No,No,35000,Ngong Road,Any,2,0,Any
+636,Kileleshwa,Westlands,Apartment,0,1,48000,No,Yes,50000,Any,Apartment,0,0,No
+639,South B,Parklands,Apartment,2,1,77000,No,No,15000,Parklands,Any,2,2,Any
+639,Westlands,Parklands,Apartment,2,1,77000,No,Yes,140000,Parklands,Apartment,0,0,Any
+639,Roysambu,Parklands,Apartment,2,1,77000,No,No,15000,Parklands,Any,0,1,Any
+639,Ruaka,Parklands,Apartment,2,1,77000,No,No,30000,Parklands,Maisonette,0,1,Any
+639,Donholm,Parklands,Apartment,2,1,77000,No,No,25000,Any,Apartment,2,0,Any
+642,South B,Kileleshwa,Apartment,0,1,54000,Yes,No,60000,Any,Apartment,3,0,Any
+644,Ngong Road,Lavington,Apartment,1,1,75000,No,No,60000,Any,Any,1,0,Any
+644,Parklands,Lavington,Apartment,1,1,75000,No,No,75000,Any,Apartment,0,1,Yes
+644,Karen,Lavington,Apartment,1,1,75000,No,No,70000,Lavington,Any,0,0,No
+644,Karen,Lavington,Apartment,1,1,75000,No,Yes,75000,Lavington,Any,1,0,Any
+645,Embakasi,South C,Apartment,2,2,52000,No,No,10000,Any,Maisonette,1,0,Any
+647,Ruiru,Ruiru,Apartment,0,1,8500,No,No,10000,Any,Bungalow,0,1,Any
+649,Kilimani,Syokimau,Bungalow,3,2,74000,No,No,105000,Syokimau,Apartment,0,0,Any
+650,Ngong Road,Lavington,Bungalow,4,4,321000,No,No,45000,Any,Any,2,1,No
+651,Rongai,Embakasi,Apartment,0,1,8500,No,Yes,10000,Embakasi,Apartment,0,1,Any
+651,Embakasi,Embakasi,Apartment,0,1,8500,No,Yes,20000,Any,Apartment,0,1,Any
+651,Roysambu,Embakasi,Apartment,0,1,8500,No,No,15000,Roysambu,Any,0,1,Yes
+652,Parklands,Ruaka,Apartment,2,1,46000,Yes,No,75000,Any,Apartment,2,2,Any
+654,Roysambu,Kasarani,Apartment,4,3,53000,No,No,50000,Any,Any,4,4,No
+655,Lang'ata,Westlands,Apartment,2,2,126000,No,No,25000,Westlands,Apartment,1,0,Any
+655,Westlands,Westlands,Apartment,2,2,126000,No,No,175000,Westlands,Maisonette,2,0,No
+655,Westlands,Westlands,Apartment,2,2,126000,No,No,170000,Westlands,Any,1,1,No
+656,Ngong Road,Lang'ata,Apartment,1,1,45000,Yes,No,55000,Any,Any,0,0,No
+657,Donholm,South B,Apartment,0,1,17000,No,No,30000,Any,Townhouse,2,2,No
+657,Kasarani,South B,Apartment,0,1,17000,No,No,20000,Parklands,Any,0,1,No
+658,Lavington,Kilimani,Apartment,2,1,90000,No,No,100000,Kilimani,Any,2,2,Yes
+658,Westlands,Kilimani,Apartment,2,1,90000,No,Yes,155000,Any,Apartment,0,1,Any
+660,South C,South B,Apartment,2,2,51000,Yes,No,55000,South B,Bungalow,2,0,Any
+660,Kasarani,South B,Apartment,2,2,51000,Yes,No,10000,Any,Bungalow,0,1,Yes
+661,Syokimau,South B,Apartment,1,1,23000,No,No,45000,South B,Any,4,4,Any
+665,Parklands,Kileleshwa,Apartment,2,2,77000,No,No,75000,Kileleshwa,Apartment,2,1,No
+665,Karen,Kileleshwa,Apartment,2,2,77000,No,Yes,120000,Kileleshwa,Apartment,2,1,Any
+665,Ngong Road,Kileleshwa,Apartment,2,2,77000,No,No,40000,Kileleshwa,Maisonette,1,1,No
+665,Ngong Road,Kileleshwa,Apartment,2,2,77000,No,No,80000,Kileleshwa,Townhouse,0,0,No
+666,Lang'ata,Lang'ata,Townhouse,4,5,127000,No,No,75000,Any,Townhouse,2,0,Any
+667,Kilimani,Kileleshwa,Apartment,0,1,57000,Yes,No,85000,Any,Any,2,0,Any
+667,Westlands,Kileleshwa,Apartment,0,1,57000,Yes,No,70000,Kileleshwa,Apartment,0,0,No
+667,Westlands,Kileleshwa,Apartment,0,1,57000,Yes,No,50000,Westlands,Any,2,0,Any
+667,Parklands,Kileleshwa,Apartment,0,1,57000,Yes,No,215000,Kileleshwa,Any,3,0,Any
+668,Kitengela,Syokimau,Apartment,2,2,36000,No,No,25000,Any,Any,3,0,Any
+669,Rongai,Rongai,Apartment,3,2,32000,No,Yes,35000,Any,Any,3,2,Any
+669,Ruaka,Rongai,Apartment,3,2,32000,No,No,55000,Rongai,Apartment,3,0,Any
+671,Rongai,Rongai,Apartment,0,1,7000,No,No,55000,Any,Townhouse,3,3,Any
+672,Westlands,Kilimani,Apartment,2,2,80000,No,No,75000,Kilimani,Any,2,1,Any
+672,Kitengela,Kilimani,Apartment,2,2,80000,No,No,20000,Kitengela,Any,2,1,Yes
+672,South C,Kilimani,Apartment,2,2,80000,No,No,75000,Any,Apartment,2,2,No
+673,Kitengela,South B,Apartment,1,1,23000,No,No,15000,Any,Any,2,2,No
+674,Kileleshwa,Westlands,Apartment,2,1,114000,No,No,155000,Ngong Road,Any,2,0,Any
+674,South B,Westlands,Apartment,2,1,114000,No,Yes,35000,Westlands,Any,3,3,Yes
+675,Ruiru,Roysambu,Apartment,0,1,12000,No,Yes,15000,Roysambu,Apartment,0,0,No
+676,Parklands,Embakasi,Apartment,2,2,32000,No,No,85000,Any,Townhouse,2,2,Any
+678,South B,South C,Apartment,2,1,54000,No,No,50000,Any,Townhouse,1,0,Any
+678,South B,South C,Apartment,2,1,54000,No,Yes,30000,Any,Apartment,2,2,Any
+679,Parklands,Westlands,Apartment,2,1,108000,No,Yes,210000,Westlands,Any,2,0,Any
+679,Kileleshwa,Westlands,Apartment,2,1,108000,No,Yes,155000,Westlands,Any,1,1,Any
+680,Ruiru,Ruiru,Bungalow,2,1,30000,No,No,20000,Any,Any,2,0,Any
+680,Ruiru,Ruiru,Bungalow,2,1,30000,No,Yes,35000,Ruiru,Any,2,1,Any
+681,Karen,Lang'ata,Apartment,3,2,80000,No,Yes,390000,Lang'ata,Any,2,0,Any
+681,Westlands,Lang'ata,Apartment,3,2,80000,No,Yes,115000,Any,Apartment,1,0,Any
+681,Lang'ata,Lang'ata,Apartment,3,2,80000,No,Yes,90000,Lang'ata,Any,2,0,No
+685,Ruaka,Kileleshwa,Apartment,1,1,60000,No,No,20000,Kileleshwa,Apartment,0,0,No
+685,Parklands,Kileleshwa,Apartment,1,1,60000,No,No,70000,Any,Apartment,2,1,Any
+686,Ngong Road,Rongai,Apartment,2,2,23000,No,No,35000,Kilimani,Apartment,1,0,Any
+687,Kitengela,Kileleshwa,Apartment,2,1,84000,No,No,10000,Kileleshwa,Apartment,1,0,Any
+687,Rongai,Kileleshwa,Apartment,2,1,84000,No,No,15000,Any,Any,1,0,Yes
+689,Ruiru,Kasarani,Apartment,0,1,13000,No,No,10000,Kasarani,Apartment,1,1,Any
+690,Rongai,Ruaka,Apartment,2,2,33000,No,No,30000,Any,Any,1,0,Any
+691,Thika Road,Donholm,Apartment,2,2,39000,Yes,Yes,45000,Any,Any,2,1,Any
+692,South C,Kilimani,Apartment,3,2,167000,Yes,No,50000,Kilimani,Apartment,2,0,Yes
+692,Kileleshwa,Kilimani,Apartment,3,2,167000,Yes,No,15000,Kilimani,Bungalow,1,1,Any
+692,Kileleshwa,Kilimani,Apartment,3,2,167000,Yes,No,240000,Kilimani,Bungalow,3,0,Yes
+692,Lang'ata,Kilimani,Apartment,3,2,167000,Yes,No,65000,Kilimani,Any,3,0,Any
+694,Westlands,Kilimani,Apartment,2,1,69000,No,Yes,150000,Any,Any,2,1,Any
+694,Kileleshwa,Kilimani,Apartment,2,1,69000,No,Yes,90000,Kilimani,Any,0,1,No
+694,Westlands,Kilimani,Apartment,2,1,69000,No,Yes,90000,Kilimani,Any,0,0,Any
+694,Kilimani,Kilimani,Apartment,2,1,69000,No,No,60000,Any,Apartment,0,0,Any
+694,Parklands,Kilimani,Apartment,2,1,69000,No,No,50000,Kilimani,Townhouse,2,0,No
+695,Thika Road,Kasarani,Apartment,2,2,29000,No,No,30000,Kasarani,Apartment,2,0,No
+696,South B,Lavington,Maisonette,4,5,296000,No,No,30000,Any,Any,2,0,Any
+696,Karen,Lavington,Maisonette,4,5,296000,No,No,50000,Ngong Road,Apartment,0,1,Any
+698,Karen,Karen,Townhouse,4,3,227000,No,No,55000,Any,Any,1,0,Yes
+698,Rongai,Karen,Townhouse,4,3,227000,No,No,10000,Karen,Any,1,0,Any
+699,Karen,Lang'ata,Apartment,3,3,76000,No,No,75000,Lang'ata,Any,2,1,Any
+699,Roysambu,Lang'ata,Apartment,3,3,76000,No,No,75000,Any,Apartment,2,0,No
+700,Thika Road,Parklands,Apartment,3,2,111000,No,No,25000,Ngong Road,Apartment,0,1,Any
+700,Rongai,Parklands,Apartment,3,2,111000,No,No,20000,Parklands,Bungalow,3,0,Any
+700,Westlands,Parklands,Apartment,3,2,111000,No,Yes,145000,Parklands,Any,2,1,Any
+701,Roysambu,Roysambu,Apartment,0,1,12500,No,Yes,25000,Roysambu,Apartment,0,0,No
+702,Lavington,Kilimani,Apartment,3,3,131000,No,Yes,155000,Kilimani,Any,3,0,No
+703,South B,South C,Apartment,4,4,94000,No,Yes,120000,South C,Bungalow,4,0,Any
+703,Embakasi,South C,Apartment,4,4,94000,No,No,30000,South C,Maisonette,2,0,Any
+704,South C,Rongai,Maisonette,3,3,39000,No,No,50000,Any,Any,0,0,Any
+705,Kitengela,Donholm,Apartment,0,1,11500,No,No,25000,Donholm,Apartment,1,0,No
+705,Donholm,Donholm,Apartment,0,1,11500,No,No,10000,Any,Apartment,1,1,Any
+705,South B,Donholm,Apartment,0,1,11500,No,Yes,25000,Donholm,Any,1,0,No
+705,Embakasi,Donholm,Apartment,0,1,11500,No,No,15000,Donholm,Maisonette,0,1,Any
+706,Syokimau,Kitengela,Apartment,1,1,14500,No,No,15000,Kitengela,Apartment,0,0,No
+706,Kitengela,Kitengela,Apartment,1,1,14500,No,Yes,15000,Kitengela,Any,1,1,No
+706,Kitengela,Kitengela,Apartment,1,1,14500,No,No,25000,Any,Any,4,4,Any
+707,Kitengela,Embakasi,Apartment,0,1,11000,No,Yes,15000,Embakasi,Apartment,0,0,No
+707,Kitengela,Embakasi,Apartment,0,1,11000,No,No,20000,Embakasi,Townhouse,2,2,Any
+707,Roysambu,Embakasi,Apartment,0,1,11000,No,No,45000,Any,Apartment,3,2,Any
+708,Roysambu,Parklands,Apartment,1,1,50000,No,No,50000,Parklands,Any,2,0,Any
+708,Parklands,Parklands,Apartment,1,1,50000,No,Yes,65000,Parklands,Any,1,1,No
+708,South B,Parklands,Apartment,1,1,50000,No,No,35000,Parklands,Any,1,1,Any
+708,Kilimani,Parklands,Apartment,1,1,50000,No,Yes,60000,Any,Any,0,0,Any
+709,Rongai,Lang'ata,Apartment,3,3,67000,No,No,20000,Lang'ata,Any,2,0,No
+709,Parklands,Lang'ata,Apartment,3,3,67000,No,No,100000,Any,Any,1,0,Any
+711,South B,South B,Apartment,3,3,59000,No,Yes,100000,Any,Any,2,1,Any
+711,Donholm,South B,Apartment,3,3,59000,No,No,55000,South B,Townhouse,2,0,No
+712,Lavington,Lavington,Apartment,3,3,123000,No,No,170000,Lavington,Apartment,3,0,Yes
+712,Rongai,Lavington,Apartment,3,3,123000,No,No,40000,Any,Any,0,1,Yes
+712,Kileleshwa,Lavington,Apartment,3,3,123000,No,No,135000,Any,Any,3,3,Yes
+712,Karen,Lavington,Apartment,3,3,123000,No,No,115000,Lang'ata,Maisonette,3,0,No
+713,Kileleshwa,South B,Apartment,2,2,47000,No,No,60000,Kilimani,Any,1,0,Yes
+713,Ngong Road,South B,Apartment,2,2,47000,No,Yes,80000,Any,Any,2,0,Any
+715,Ruiru,Ruiru,Maisonette,3,3,39000,No,No,75000,Any,Apartment,4,0,No
+717,Karen,Ruaka,Apartment,3,3,63000,No,Yes,75000,Any,Any,0,1,Any
+718,Kitengela,Embakasi,Apartment,2,1,26000,No,No,30000,Any,Any,0,1,Yes
+718,Syokimau,Embakasi,Apartment,2,1,26000,No,Yes,45000,Embakasi,Any,2,1,No
+718,Embakasi,Embakasi,Apartment,2,1,26000,No,No,10000,Embakasi,Apartment,1,0,Any
+718,Donholm,Embakasi,Apartment,2,1,26000,No,Yes,40000,Embakasi,Apartment,2,0,No
+719,Kitengela,South B,Apartment,1,1,23000,No,No,35000,Any,Any,2,0,Any
+719,South C,South B,Apartment,1,1,23000,No,No,25000,Any,Any,0,0,Any
+719,Embakasi,South B,Apartment,1,1,23000,No,No,35000,South B,Any,3,0,No
+720,Westlands,Ruaka,Townhouse,5,6,135000,No,No,70000,Ruaka,Apartment,0,0,No
+721,Westlands,Kilimani,Apartment,1,1,60000,No,No,180000,Kilimani,Any,3,2,Any
+721,Karen,Kilimani,Apartment,1,1,60000,No,Yes,170000,Any,Apartment,0,0,Any
+721,Parklands,Kilimani,Apartment,1,1,60000,No,No,80000,Kilimani,Townhouse,3,0,Any
+721,Roysambu,Kilimani,Apartment,1,1,60000,No,No,45000,Thika Road,Apartment,4,0,No
+722,Embakasi,Embakasi,Apartment,1,1,14500,No,Yes,15000,Embakasi,Apartment,1,1,Any
+722,South B,Embakasi,Apartment,1,1,14500,No,No,125000,Any,Any,4,3,Yes
+723,Embakasi,Syokimau,Apartment,2,1,35000,No,No,35000,Syokimau,Bungalow,2,2,Yes
+725,Parklands,Roysambu,Townhouse,4,3,69000,No,Yes,70000,Any,Any,2,1,Any
+727,Thika Road,Westlands,Apartment,4,3,230000,No,No,30000,Westlands,Bungalow,1,1,Yes
+727,Parklands,Westlands,Apartment,4,3,230000,No,No,35000,Westlands,Apartment,1,1,Any
+728,Syokimau,South B,Apartment,3,3,68000,No,No,80000,South B,Maisonette,3,0,Any
+728,Westlands,South B,Apartment,3,3,68000,No,Yes,115000,Any,Any,2,0,Any
+729,Donholm,South C,Apartment,0,1,18000,No,Yes,25000,South C,Any,0,0,Any
+729,Kileleshwa,South C,Apartment,0,1,18000,No,No,60000,Any,Any,2,1,No
+731,Embakasi,Roysambu,Apartment,1,1,19500,No,Yes,30000,Any,Apartment,1,1,Any
+731,Roysambu,Roysambu,Apartment,1,1,19500,No,No,20000,Roysambu,Bungalow,1,0,Any
+731,Kasarani,Roysambu,Apartment,1,1,19500,No,Yes,25000,Roysambu,Any,0,1,Any
+732,Ruaka,South C,Apartment,0,1,20000,No,No,20000,Any,Any,0,0,Any
+732,South B,South C,Apartment,0,1,20000,No,Yes,20000,South C,Any,0,1,Any
+732,Rongai,South C,Apartment,0,1,20000,No,No,25000,South C,Any,0,1,No
+733,Embakasi,Ruiru,Apartment,1,1,14500,No,No,20000,Syokimau,Apartment,0,1,No
+733,Thika Road,Ruiru,Apartment,1,1,14500,No,Yes,25000,Any,Any,1,1,Yes
+734,Thika Road,Ruiru,Apartment,2,2,22000,No,Yes,30000,Ruiru,Any,2,2,No
+734,Ruiru,Ruiru,Apartment,2,2,22000,No,No,20000,Ruiru,Townhouse,0,1,No
+735,Syokimau,Kitengela,Maisonette,3,3,33000,No,No,60000,Any,Any,3,3,Yes
+737,Ngong Road,Kasarani,Apartment,3,2,37000,No,Yes,80000,Any,Any,3,0,No
+737,Embakasi,Kasarani,Apartment,3,2,37000,No,Yes,40000,Any,Any,3,2,Yes
+738,Syokimau,Karen,Apartment,0,1,34000,No,Yes,40000,Any,Bungalow,0,1,No
+738,Syokimau,Karen,Apartment,0,1,34000,No,No,35000,Karen,Apartment,0,0,Any
+739,Ngong Road,Parklands,Apartment,0,1,36000,No,No,115000,Any,Apartment,4,0,Any
+739,Ngong Road,Parklands,Apartment,0,1,36000,No,No,35000,Any,Any,0,0,Any
+739,Parklands,Parklands,Apartment,0,1,36000,No,Yes,45000,Parklands,Any,0,1,No
+740,Parklands,Parklands,Apartment,3,3,101000,No,No,110000,Any,Any,2,2,Yes
+740,Embakasi,Parklands,Apartment,3,3,101000,No,No,90000,Any,Apartment,3,0,Any
+740,Thika Road,Parklands,Apartment,3,3,101000,No,No,25000,Kasarani,Apartment,0,0,No
+741,Kitengela,Embakasi,Apartment,2,2,28000,No,Yes,30000,Embakasi,Apartment,2,0,Any
+744,Ruaka,Lavington,Bungalow,4,4,334000,No,No,45000,Lavington,Any,1,1,No
+744,Lang'ata,Lavington,Bungalow,4,4,334000,No,No,75000,Lavington,Apartment,0,1,Yes
+745,Syokimau,Donholm,Apartment,2,2,27000,No,No,20000,Any,Apartment,2,2,Any
+745,Thika Road,Donholm,Apartment,2,2,27000,No,Yes,35000,Donholm,Apartment,2,1,No
+745,Roysambu,Donholm,Apartment,2,2,27000,No,No,25000,Donholm,Apartment,2,2,No
+746,South C,South C,Apartment,3,3,89000,No,Yes,115000,South C,Any,3,0,Any
+746,Ngong Road,South C,Apartment,3,3,89000,No,Yes,125000,Any,Any,3,0,Any
+746,Parklands,South C,Apartment,3,3,89000,No,No,100000,South C,Apartment,3,3,Any
+747,Karen,Kitengela,Maisonette,5,6,74000,No,Yes,145000,Any,Any,3,0,Any
+747,Syokimau,Kitengela,Maisonette,5,6,74000,No,No,85000,South B,Bungalow,2,1,Any
+747,Westlands,Kitengela,Maisonette,5,6,74000,No,Yes,225000,Kitengela,Any,3,3,Any
+748,Karen,Syokimau,Bungalow,3,3,76000,No,Yes,90000,Syokimau,Bungalow,3,3,No
+749,Thika Road,Karen,Apartment,1,1,63000,No,No,25000,Any,Any,0,0,Any
+750,Ruaka,Kilimani,Apartment,1,1,58000,No,No,35000,Donholm,Bungalow,2,0,No
+750,Lavington,Kilimani,Apartment,1,1,58000,No,Yes,80000,Kilimani,Any,1,1,Any
+751,Ngong Road,Kileleshwa,Apartment,0,1,30000,No,Yes,30000,Any,Any,0,1,No
+751,Ngong Road,Kileleshwa,Apartment,0,1,30000,No,No,35000,Any,Any,0,1,Yes
+751,Lang'ata,Kileleshwa,Apartment,0,1,30000,No,No,30000,Any,Apartment,0,1,Any
+751,Embakasi,Kileleshwa,Apartment,0,1,30000,No,No,35000,Kileleshwa,Apartment,2,0,Any
+751,Embakasi,Kileleshwa,Apartment,0,1,30000,No,Yes,30000,Any,Apartment,0,0,Any
+751,Ngong Road,Kileleshwa,Apartment,0,1,30000,No,No,65000,Any,Apartment,1,1,No
+751,Westlands,Kileleshwa,Apartment,0,1,30000,No,Yes,125000,Any,Any,0,0,Yes
+751,Donholm,Kileleshwa,Apartment,0,1,30000,No,No,15000,Any,Apartment,0,0,Any
+753,Ruiru,Donholm,Apartment,4,3,48000,No,No,65000,Donholm,Maisonette,4,4,Any
+753,South C,Donholm,Apartment,4,3,48000,No,Yes,125000,Any,Apartment,4,4,Any
+753,Kasarani,Donholm,Apartment,4,3,48000,No,No,50000,Donholm,Townhouse,2,0,No
+753,South C,Donholm,Apartment,4,3,48000,No,Yes,130000,Donholm,Any,4,3,No
+753,Donholm,Donholm,Apartment,4,3,48000,No,No,45000,Embakasi,Any,3,2,Any
+753,Parklands,Donholm,Apartment,4,3,48000,No,Yes,300000,Any,Apartment,4,0,Any
+753,Kitengela,Donholm,Apartment,4,3,48000,No,Yes,70000,Donholm,Any,4,0,No
+756,Kilimani,Kitengela,Maisonette,4,4,48000,No,Yes,80000,Kitengela,Any,0,1,Any
+756,Kitengela,Kitengela,Maisonette,4,4,48000,No,No,20000,Kasarani,Any,3,0,No
+757,Embakasi,Westlands,Apartment,3,3,147000,No,No,25000,Any,Any,2,2,Any
+757,Westlands,Westlands,Apartment,3,3,147000,No,Yes,170000,Westlands,Any,3,3,Any
+758,Embakasi,Roysambu,Maisonette,5,4,80000,No,No,65000,Any,Any,2,0,Yes
+759,Parklands,South C,Apartment,1,1,41000,Yes,Yes,45000,Any,Apartment,0,0,Any
+759,Embakasi,South C,Apartment,1,1,41000,Yes,Yes,50000,South C,Apartment,0,1,Any
+760,Roysambu,Westlands,Apartment,2,2,119000,No,No,85000,Westlands,Apartment,3,0,No
+761,Lang'ata,Kilimani,Apartment,1,1,61000,No,No,100000,Kilimani,Maisonette,4,0,Yes
+762,Kilimani,Ruaka,Apartment,1,1,26000,No,Yes,55000,Any,Any,0,1,Any
+764,Ruiru,Ruiru,Apartment,2,1,20000,No,No,20000,Any,Any,0,0,Yes
+764,Thika Road,Ruiru,Apartment,2,1,20000,No,Yes,40000,Any,Any,2,1,No
+764,Thika Road,Ruiru,Apartment,2,1,20000,No,Yes,25000,Ruiru,Apartment,2,0,Any
+764,Ruiru,Ruiru,Apartment,2,1,20000,No,Yes,30000,Any,Apartment,0,0,Any
+766,Kileleshwa,Lavington,Townhouse,4,3,274000,No,No,90000,Any,Any,3,2,Any
+766,Kileleshwa,Lavington,Townhouse,4,3,274000,No,No,60000,Lavington,Apartment,2,1,No
+767,Karen,Kilimani,Apartment,2,1,70000,No,No,65000,Any,Any,0,0,Any
+767,South C,Kilimani,Apartment,2,1,70000,No,Yes,160000,Kilimani,Any,2,1,Any
+767,Embakasi,Kilimani,Apartment,2,1,70000,No,No,10000,Ruaka,Townhouse,1,0,No
+767,Lang'ata,Kilimani,Apartment,2,1,70000,No,No,70000,Any,Apartment,2,1,No
+768,Embakasi,Parklands,Apartment,2,2,90000,Yes,No,10000,Donholm,Any,0,1,No
+768,Parklands,Parklands,Apartment,2,2,90000,Yes,Yes,100000,Any,Any,1,1,Yes
+768,Embakasi,Parklands,Apartment,2,2,90000,Yes,No,10000,Any,Any,0,0,No
+769,Ruaka,Ngong Road,Apartment,2,2,59000,No,No,85000,Any,Any,4,3,Yes
+770,Westlands,Parklands,Apartment,2,2,82000,No,No,125000,Parklands,Maisonette,1,1,Any
+771,Thika Road,Ruiru,Apartment,1,1,16500,No,No,20000,Ruiru,Maisonette,1,1,Any
+771,Ruiru,Ruiru,Apartment,1,1,16500,No,No,15000,Ruiru,Any,1,1,Any
+773,Lang'ata,Kilimani,Apartment,2,1,76000,No,No,70000,Kilimani,Any,2,0,Yes
+773,Lang'ata,Kilimani,Apartment,2,1,76000,No,No,75000,Kilimani,Apartment,2,0,Any
+773,Parklands,Kilimani,Apartment,2,1,76000,No,Yes,85000,Kilimani,Any,2,0,Any
+773,South B,Kilimani,Apartment,2,1,76000,No,No,30000,Any,Maisonette,1,0,No
+773,Parklands,Kilimani,Apartment,2,1,76000,No,No,70000,Roysambu,Any,2,2,Any
+773,Lang'ata,Kilimani,Apartment,2,1,76000,No,No,90000,Kilimani,Apartment,2,2,Any
+773,Parklands,Kilimani,Apartment,2,1,76000,No,Yes,115000,Any,Apartment,2,0,Yes
+774,Ruiru,Lavington,Townhouse,3,3,179000,No,No,10000,Thika Road,Any,0,0,Any
+775,Parklands,Kasarani,Apartment,0,1,11000,No,Yes,55000,Kasarani,Apartment,0,1,No
+775,Thika Road,Kasarani,Apartment,0,1,11000,No,No,10000,Kasarani,Maisonette,0,1,Yes
+775,Kitengela,Kasarani,Apartment,0,1,11000,No,No,20000,Any,Apartment,0,1,Any
+775,Donholm,Kasarani,Apartment,0,1,11000,No,No,25000,Kasarani,Any,1,1,No
+776,Ruaka,Parklands,Apartment,4,3,180000,Yes,No,20000,Any,Any,0,1,Any
+777,Thika Road,Roysambu,Maisonette,4,4,74000,No,Yes,95000,Roysambu,Any,4,0,Any
+777,Roysambu,Roysambu,Maisonette,4,4,74000,No,No,85000,Any,Townhouse,3,0,Any
+779,Thika Road,Thika Road,Apartment,2,2,23000,No,No,25000,Thika Road,Townhouse,0,1,No
+781,Kitengela,Kasarani,Apartment,2,1,30000,No,No,30000,Lang'ata,Maisonette,3,2,No
+781,South C,Kasarani,Apartment,2,1,30000,No,No,95000,Westlands,Bungalow,2,0,Any
+781,Ruiru,Kasarani,Apartment,2,1,30000,No,No,20000,Kasarani,Apartment,2,1,Any
+782,Rongai,South C,Apartment,3,3,70000,No,No,30000,South C,Apartment,2,1,No
+782,South B,South C,Apartment,3,3,70000,No,No,20000,South C,Any,2,0,Any
+784,Embakasi,Roysambu,Apartment,2,1,24000,No,No,20000,Roysambu,Any,2,0,Any
+785,Lang'ata,Ngong Road,Apartment,1,1,36000,No,No,70000,Ngong Road,Maisonette,2,1,Any
+785,Lang'ata,Ngong Road,Apartment,1,1,36000,No,Yes,40000,Any,Any,0,1,No
+785,Lang'ata,Ngong Road,Apartment,1,1,36000,No,No,35000,Any,Any,0,0,Any
+785,Kileleshwa,Ngong Road,Apartment,1,1,36000,No,No,370000,Kilimani,Any,4,4,No
+788,Ruiru,Kileleshwa,Apartment,2,1,100000,No,No,15000,Any,Bungalow,1,0,Any
+788,Parklands,Kileleshwa,Apartment,2,1,100000,No,No,40000,Kileleshwa,Any,1,1,No
+790,Ruaka,Kileleshwa,Apartment,1,1,76000,Yes,No,20000,Kileleshwa,Apartment,2,0,Any
+791,Roysambu,Rongai,Apartment,4,3,37000,No,No,30000,Any,Bungalow,1,1,Yes
+792,Karen,Westlands,Apartment,4,3,262000,No,No,350000,Lavington,Any,3,0,No
+793,Kileleshwa,Kileleshwa,Apartment,1,1,55000,No,No,70000,Lavington,Any,1,0,Any
+796,Syokimau,Lang'ata,Apartment,1,1,47000,Yes,No,50000,Any,Apartment,2,0,Any
+796,Kilimani,Lang'ata,Apartment,1,1,47000,Yes,No,50000,Lang'ata,Maisonette,1,0,No
+799,Kilimani,Ruiru,Bungalow,5,6,80000,No,No,215000,Ruiru,Maisonette,4,4,Any
+799,Kileleshwa,Ruiru,Bungalow,5,6,80000,No,No,245000,Ruiru,Apartment,4,0,Yes
+800,Ngong Road,Thika Road,Apartment,0,1,17000,No,Yes,40000,Thika Road,Apartment,0,0,Any
+801,Kasarani,Kasarani,Apartment,1,1,17500,No,No,25000,Kasarani,Any,1,0,Yes
+802,Parklands,Syokimau,Apartment,2,2,27000,No,Yes,80000,Any,Any,2,2,Any
+802,Embakasi,Syokimau,Apartment,2,2,27000,No,No,25000,Syokimau,Townhouse,2,0,Any
+802,South C,Syokimau,Apartment,2,2,27000,No,Yes,35000,Any,Any,1,0,Any
+802,Kitengela,Syokimau,Apartment,2,2,27000,No,Yes,40000,Syokimau,Any,2,0,Any
+803,Kitengela,Donholm,Apartment,2,1,29000,No,No,10000,Donholm,Maisonette,3,0,Any
+804,Rongai,Karen,Apartment,2,2,100000,No,No,30000,Any,Bungalow,2,2,Any
+804,Karen,Karen,Apartment,2,2,100000,No,No,55000,Karen,Any,1,1,Any
+805,Kasarani,Thika Road,Apartment,3,2,42000,No,No,110000,Thika Road,Maisonette,3,3,Any
+805,Kasarani,Thika Road,Apartment,3,2,42000,No,No,70000,Thika Road,Bungalow,3,3,Yes
+805,Kilimani,Thika Road,Apartment,3,2,42000,No,No,125000,Lavington,Apartment,2,1,Any
+808,Embakasi,South C,Apartment,1,1,35000,No,No,30000,South C,Any,2,0,No
+810,Kileleshwa,Ngong Road,Maisonette,4,3,147000,No,No,230000,Ngong Road,Apartment,4,0,Any
+811,Kasarani,Westlands,Apartment,3,2,144000,No,No,30000,Any,Any,2,0,No
+812,Kilimani,Ngong Road,Apartment,3,2,85000,No,Yes,125000,Any,Apartment,2,0,No
+812,Lang'ata,Ngong Road,Apartment,3,2,85000,No,No,20000,Ngong Road,Apartment,0,1,Any
+813,Kasarani,Ruaka,Apartment,4,4,69000,No,No,70000,Roysambu,Apartment,3,3,Any
+813,Ruaka,Ruaka,Apartment,4,4,69000,No,No,70000,Any,Any,1,1,Yes
+813,Kasarani,Ruaka,Apartment,4,4,69000,No,No,75000,Any,Bungalow,4,0,Any
+814,Kasarani,Lang'ata,Apartment,3,3,74000,No,No,105000,Any,Townhouse,3,0,Yes
+814,Ngong Road,Lang'ata,Apartment,3,3,74000,No,No,25000,Any,Apartment,1,0,No
+815,Rongai,Ruaka,Apartment,2,1,44000,No,No,20000,South C,Any,2,1,No
+816,Karen,Parklands,Apartment,2,1,68000,No,No,310000,Parklands,Apartment,4,4,Any
+816,South C,Parklands,Apartment,2,1,68000,No,Yes,80000,Parklands,Apartment,2,1,Any
+817,Roysambu,Parklands,Apartment,1,1,56000,No,No,20000,Any,Any,0,1,No
+817,Ruaka,Parklands,Apartment,1,1,56000,No,No,15000,Ruaka,Bungalow,0,1,Any
+817,Roysambu,Parklands,Apartment,1,1,56000,No,No,25000,Parklands,Townhouse,2,1,No
+817,Ngong Road,Parklands,Apartment,1,1,56000,No,No,60000,Any,Any,0,1,Yes
+818,Kilimani,Westlands,Apartment,3,2,147000,No,No,145000,Westlands,Any,2,1,Any
+818,Ngong Road,Westlands,Apartment,3,2,147000,No,No,65000,Westlands,Apartment,3,3,No
+819,Rongai,Karen,Apartment,0,1,37000,No,No,25000,Karen,Bungalow,2,0,Any
+820,Roysambu,Kileleshwa,Apartment,1,1,60000,No,No,40000,Any,Any,1,0,No
+821,Kileleshwa,Westlands,Apartment,3,3,169000,No,No,230000,Westlands,Maisonette,3,2,Any
+821,Lavington,Westlands,Apartment,3,3,169000,No,Yes,265000,Any,Any,2,0,Any
+821,Rongai,Westlands,Apartment,3,3,169000,No,No,35000,Rongai,Apartment,3,0,Any
+822,Donholm,Embakasi,Apartment,3,3,39000,No,No,40000,Embakasi,Maisonette,2,2,Any
+823,Rongai,Kileleshwa,Maisonette,4,4,211000,No,No,20000,Kileleshwa,Any,0,0,Any
+823,Karen,Kileleshwa,Maisonette,4,4,211000,No,Yes,335000,Kileleshwa,Any,4,0,Any
+824,Rongai,Lang'ata,Apartment,3,2,66000,No,No,130000,Lang'ata,Any,3,3,No
+826,Syokimau,Kitengela,Apartment,4,4,42000,No,No,40000,Kitengela,Any,1,1,Any
+826,South C,Kitengela,Apartment,4,4,42000,No,Yes,60000,Kitengela,Maisonette,2,0,Any
+827,Lang'ata,Karen,Townhouse,5,5,322000,No,No,55000,Karen,Apartment,2,0,No
+827,Rongai,Karen,Townhouse,5,5,322000,No,No,15000,Karen,Any,0,0,Any
+828,Parklands,Westlands,Apartment,0,1,37000,No,Yes,45000,Any,Any,0,0,No
+828,Lavington,Westlands,Apartment,0,1,37000,No,No,80000,Westlands,Any,0,1,Any
+828,South B,Westlands,Apartment,0,1,37000,No,No,25000,Westlands,Apartment,2,0,Any
+828,Lavington,Westlands,Apartment,0,1,37000,No,No,70000,Westlands,Maisonette,0,0,Any
+828,Lang'ata,Westlands,Apartment,0,1,37000,No,No,40000,Ngong Road,Townhouse,0,0,Any
+829,Syokimau,South C,Apartment,3,3,71000,No,No,90000,Donholm,Any,3,0,Any
+831,Ruaka,Ruaka,Apartment,2,2,44000,No,No,20000,Any,Any,2,0,Any
+833,Kileleshwa,Kilimani,Apartment,1,1,58000,No,Yes,65000,Kilimani,Any,1,0,Any
+833,Westlands,Kilimani,Apartment,1,1,58000,No,No,155000,Kilimani,Maisonette,1,0,No
+833,Kasarani,Kilimani,Apartment,1,1,58000,No,No,20000,Any,Apartment,1,0,No
+833,Lang'ata,Kilimani,Apartment,1,1,58000,No,No,55000,Kilimani,Bungalow,0,0,Any
+833,Ruaka,Kilimani,Apartment,1,1,58000,No,No,30000,Any,Any,2,2,No
+833,Kileleshwa,Kilimani,Apartment,1,1,58000,No,Yes,55000,Kilimani,Apartment,1,0,Any
+833,Kilimani,Kilimani,Apartment,1,1,58000,No,Yes,70000,Any,Any,0,0,No
+833,Ngong Road,Kilimani,Apartment,1,1,58000,No,No,35000,Kilimani,Apartment,1,0,Any
+834,South B,South C,Apartment,2,2,49000,No,No,30000,Any,Any,0,1,Any
+834,Donholm,South C,Apartment,2,2,49000,No,No,25000,South C,Any,2,0,No
+834,Thika Road,South C,Apartment,2,2,49000,No,No,25000,Donholm,Any,1,0,Any
+834,Rongai,South C,Apartment,2,2,49000,No,No,50000,Any,Apartment,3,0,Any
+835,Lang'ata,Kitengela,Apartment,2,1,18000,No,No,35000,Kitengela,Townhouse,1,0,Any
+835,Syokimau,Kitengela,Apartment,2,1,18000,No,No,60000,Kitengela,Apartment,3,0,Any
+835,Embakasi,Kitengela,Apartment,2,1,18000,No,Yes,30000,Any,Any,2,0,No
+837,Embakasi,Lavington,Townhouse,5,5,454000,Yes,No,25000,Any,Any,0,1,Any
+837,Kitengela,Lavington,Townhouse,5,5,454000,Yes,No,35000,Lavington,Apartment,3,0,No
+839,Thika Road,Thika Road,Apartment,2,1,34000,No,No,35000,Thika Road,Any,2,2,Any
+839,Ruiru,Thika Road,Apartment,2,1,34000,No,Yes,35000,Thika Road,Any,0,1,No
+840,Ruaka,Kileleshwa,Apartment,1,1,63000,No,No,20000,Kileleshwa,Bungalow,2,1,Any
+842,Rongai,Rongai,Apartment,2,1,24000,No,Yes,45000,Any,Any,0,0,No
+843,Karen,Lang'ata,Apartment,2,2,51000,No,Yes,115000,Lang'ata,Any,1,0,Any
+843,Ngong Road,Lang'ata,Apartment,2,2,51000,No,No,50000,Lang'ata,Any,2,2,No
+843,Lang'ata,Lang'ata,Apartment,2,2,51000,No,Yes,55000,Lang'ata,Apartment,2,2,Any
+843,Roysambu,Lang'ata,Apartment,2,2,51000,No,No,65000,Any,Townhouse,2,1,Yes
+843,Karen,Lang'ata,Apartment,2,2,51000,No,No,70000,Kileleshwa,Any,0,1,Any
+845,Karen,Kileleshwa,Apartment,4,4,192000,No,No,180000,Kileleshwa,Apartment,4,0,Yes
+845,Ngong Road,Kileleshwa,Apartment,4,4,192000,No,Yes,230000,Kileleshwa,Apartment,4,0,No
+845,Ruiru,Kileleshwa,Apartment,4,4,192000,No,No,20000,Any,Any,2,0,Any
+846,Donholm,Kasarani,Apartment,1,1,18500,No,Yes,25000,Any,Apartment,0,1,Any
+846,Roysambu,Kasarani,Apartment,1,1,18500,No,No,20000,Any,Bungalow,1,1,No
+847,South C,Kilimani,Apartment,1,1,55000,No,Yes,80000,Any,Apartment,1,0,Yes
+847,Ruaka,Kilimani,Apartment,1,1,55000,No,No,30000,Kileleshwa,Apartment,1,1,Any
+847,Kilimani,Kilimani,Apartment,1,1,55000,No,No,55000,Kilimani,Any,1,1,Any
+848,Kitengela,Lang'ata,Apartment,3,3,71000,No,No,15000,Any,Bungalow,1,0,Any
+848,South B,Lang'ata,Apartment,3,3,71000,No,Yes,75000,Any,Maisonette,3,0,Yes
+848,Lang'ata,Lang'ata,Apartment,3,3,71000,No,No,65000,Any,Any,3,0,No
+849,Ngong Road,Lavington,Apartment,3,2,165000,No,No,25000,Lavington,Any,1,1,No
+849,Kileleshwa,Lavington,Apartment,3,2,165000,No,No,155000,Lavington,Apartment,3,0,Any
+849,Westlands,Lavington,Apartment,3,2,165000,No,No,110000,Lavington,Any,2,0,Any
+850,Roysambu,Parklands,Apartment,2,2,95000,No,No,40000,Parklands,Apartment,1,0,Any
+850,Syokimau,Parklands,Apartment,2,2,95000,No,No,30000,Lang'ata,Any,2,1,No
+852,Kileleshwa,Ruaka,Apartment,1,1,27000,No,Yes,85000,Any,Apartment,0,1,Any
+853,Ruaka,Kilimani,Apartment,0,1,29000,No,Yes,35000,Kilimani,Apartment,0,0,Any
+853,Kileleshwa,Kilimani,Apartment,0,1,29000,No,No,35000,Ngong Road,Apartment,0,1,Any
+853,South C,Kilimani,Apartment,0,1,29000,No,No,40000,Kilimani,Maisonette,0,0,Any
+853,Kileleshwa,Kilimani,Apartment,0,1,29000,No,Yes,120000,Kilimani,Apartment,0,1,No
+853,South C,Kilimani,Apartment,0,1,29000,No,Yes,35000,Kilimani,Apartment,0,1,Any
+854,Roysambu,Thika Road,Apartment,4,4,54000,No,Yes,70000,Any,Apartment,4,4,Any
+855,Rongai,Rongai,Maisonette,4,4,58000,No,No,15000,Rongai,Any,0,1,Any
+855,Kilimani,Rongai,Maisonette,4,4,58000,No,Yes,100000,Any,Any,2,2,Any
+856,Westlands,Kilimani,Townhouse,4,5,218000,No,Yes,365000,Kilimani,Townhouse,3,0,Any
+856,Kilimani,Kilimani,Townhouse,4,5,218000,No,No,215000,Any,Any,4,3,No
+859,Donholm,Kilimani,Apartment,3,3,207000,Yes,No,25000,Kilimani,Any,2,0,Any
+860,Kitengela,Syokimau,Apartment,0,1,16500,No,No,15000,Syokimau,Maisonette,0,1,Any
+860,Kasarani,Syokimau,Apartment,0,1,16500,No,No,15000,Roysambu,Any,0,1,Any
+860,Syokimau,Syokimau,Apartment,0,1,16500,No,No,15000,Ruaka,Any,0,0,Any
+860,Syokimau,Syokimau,Apartment,0,1,16500,No,No,15000,South B,Townhouse,0,1,No
+860,Embakasi,Syokimau,Apartment,0,1,16500,No,No,15000,Parklands,Maisonette,0,1,Any
+860,Donholm,Syokimau,Apartment,0,1,16500,No,No,15000,Embakasi,Townhouse,0,1,No
+861,Parklands,Parklands,Apartment,2,1,78000,No,Yes,90000,Any,Any,2,0,Any
+861,Roysambu,Parklands,Apartment,2,1,78000,No,No,10000,Parklands,Any,0,0,Any
+862,Donholm,Embakasi,Apartment,2,1,30000,No,Yes,40000,Embakasi,Any,2,0,Any
+863,Rongai,Lang'ata,Apartment,1,1,41000,No,No,20000,Any,Any,2,0,Any
+863,Karen,Lang'ata,Apartment,1,1,41000,No,Yes,135000,Any,Apartment,1,1,Any
+864,Embakasi,Donholm,Apartment,2,2,28000,No,No,35000,Donholm,Townhouse,1,1,No
+865,Donholm,Donholm,Apartment,2,2,30000,No,No,50000,Donholm,Apartment,3,0,Any
+865,Kasarani,Donholm,Apartment,2,2,30000,No,Yes,65000,Donholm,Bungalow,2,0,Any
+865,Kileleshwa,Donholm,Apartment,2,2,30000,No,Yes,40000,Any,Any,1,0,No
+865,Embakasi,Donholm,Apartment,2,2,30000,No,Yes,30000,Donholm,Any,1,0,Any
+865,Embakasi,Donholm,Apartment,2,2,30000,No,No,25000,Donholm,Apartment,3,0,No
+866,Parklands,Kilimani,Apartment,3,3,182000,No,No,230000,Kilimani,Any,2,1,Any
+867,Syokimau,Ngong Road,Apartment,2,1,99000,Yes,No,105000,Any,Apartment,2,2,No
+868,Kitengela,Roysambu,Maisonette,3,4,60000,No,No,105000,Any,Apartment,3,2,Any
+870,Parklands,Donholm,Apartment,1,1,16000,No,No,75000,Any,Any,2,0,Any
+870,South B,Donholm,Apartment,1,1,16000,No,Yes,55000,Donholm,Any,1,1,Any
+872,Embakasi,Syokimau,Apartment,3,3,49000,No,No,45000,Syokimau,Apartment,3,0,No
+872,Kitengela,Syokimau,Apartment,3,3,49000,No,No,45000,Any,Maisonette,3,0,Any
+872,Kitengela,Syokimau,Apartment,3,3,49000,No,No,15000,Syokimau,Any,0,0,No
+874,Kilimani,Ngong Road,Apartment,3,3,90000,No,Yes,115000,Ngong Road,Apartment,3,0,No
+874,South C,Ngong Road,Apartment,3,3,90000,No,No,35000,Any,Any,1,0,No
+874,Kilimani,Ngong Road,Apartment,3,3,90000,No,No,230000,Kilimani,Bungalow,3,2,Any
+875,Thika Road,Ruiru,Bungalow,4,3,53000,No,No,65000,Ruiru,Apartment,4,4,Any
+875,Parklands,Ruiru,Bungalow,4,3,53000,No,No,160000,Any,Any,4,0,Any
+876,Donholm,Embakasi,Apartment,1,1,16000,No,Yes,20000,Any,Any,1,0,No
+876,Donholm,Embakasi,Apartment,1,1,16000,No,Yes,25000,Any,Any,0,1,Any
+876,Embakasi,Embakasi,Apartment,1,1,16000,No,No,10000,Embakasi,Apartment,1,0,Any
+877,Kasarani,Westlands,Apartment,2,1,115000,No,No,60000,Westlands,Any,2,1,Any
+877,Parklands,Westlands,Apartment,2,1,115000,No,No,240000,Westlands,Bungalow,3,3,No
+877,Ruaka,Westlands,Apartment,2,1,115000,No,No,45000,Any,Maisonette,2,0,No
+878,Lang'ata,Karen,Bungalow,2,2,120000,No,No,35000,Karen,Any,0,1,Any
+878,Lang'ata,Karen,Bungalow,2,2,120000,No,No,90000,Karen,Any,3,0,No
+878,Rongai,Karen,Bungalow,2,2,120000,No,No,35000,Karen,Any,4,0,Any
+878,Karen,Karen,Bungalow,2,2,120000,No,No,115000,Any,Apartment,2,0,No
+880,Ruiru,South B,Apartment,1,1,29000,No,No,30000,Syokimau,Any,1,1,No
+881,South B,Ruiru,Apartment,2,2,22000,No,No,20000,Ruiru,Apartment,0,1,Any
+883,Westlands,Lavington,Maisonette,4,5,268000,No,No,45000,Any,Any,1,0,Any
+883,Kasarani,Lavington,Maisonette,4,5,268000,No,No,55000,Lavington,Apartment,4,0,No
+885,Westlands,Kileleshwa,Apartment,3,3,169000,Yes,No,160000,Any,Apartment,2,0,Yes
+885,Rongai,Kileleshwa,Apartment,3,3,169000,Yes,No,15000,Any,Any,1,0,No
+886,Lang'ata,South C,Apartment,1,1,29000,No,Yes,40000,Any,Apartment,0,0,Any
+887,Ruiru,Ruiru,Maisonette,3,2,36000,No,Yes,80000,Ruiru,Any,3,3,Any
+887,Ruiru,Ruiru,Maisonette,3,2,36000,No,No,50000,Any,Townhouse,2,2,Any
+887,Lavington,Ruiru,Maisonette,3,2,36000,No,No,75000,Any,Apartment,1,0,Any
+889,Kitengela,Westlands,Apartment,2,1,124000,No,No,10000,Any,Any,3,0,No
+891,Ruaka,Ruaka,Maisonette,3,3,68000,No,No,25000,Any,Bungalow,2,0,No
+891,Ruiru,Ruaka,Maisonette,3,3,68000,No,No,20000,Thika Road,Townhouse,2,1,Any
+891,Westlands,Ruaka,Maisonette,3,3,68000,No,No,195000,Any,Townhouse,2,0,Any
+891,Ngong Road,Ruaka,Maisonette,3,3,68000,No,No,155000,Any,Apartment,3,3,Any
+892,Ngong Road,Ruaka,Apartment,3,3,61000,No,Yes,80000,Ruaka,Any,1,1,No
+892,Lavington,Ruaka,Apartment,3,3,61000,No,No,155000,Any,Apartment,3,0,Yes
+893,Ruaka,Rongai,Apartment,1,1,12000,No,Yes,35000,Rongai,Any,0,1,No
+894,Rongai,Ngong Road,Apartment,3,3,82000,No,No,15000,Ngong Road,Any,2,2,Any
+894,Lang'ata,Ngong Road,Apartment,3,3,82000,No,Yes,100000,Ngong Road,Any,3,2,No
+894,Lavington,Ngong Road,Apartment,3,3,82000,No,Yes,270000,Ngong Road,Apartment,3,3,Any
+895,Kasarani,Embakasi,Townhouse,3,2,47000,No,No,30000,Embakasi,Apartment,2,2,Any
+895,South C,Embakasi,Townhouse,3,2,47000,No,No,60000,Westlands,Any,2,1,Any
+895,Thika Road,Embakasi,Townhouse,3,2,47000,No,No,55000,Any,Bungalow,2,0,No
+896,Donholm,Kitengela,Apartment,3,3,29000,No,No,30000,Any,Apartment,1,1,Any
+896,Syokimau,Kitengela,Apartment,3,3,29000,No,No,30000,South B,Any,0,1,Any
+897,Karen,Kileleshwa,Apartment,2,1,111000,No,No,50000,Kileleshwa,Any,2,0,Any
+899,Ruiru,Thika Road,Apartment,1,1,19000,No,Yes,25000,Thika Road,Apartment,0,1,Any
+900,South C,Donholm,Apartment,2,1,23000,No,Yes,45000,Any,Apartment,1,1,Any
+900,Donholm,Donholm,Apartment,2,1,23000,No,No,15000,Donholm,Apartment,1,0,Any
+900,South B,Donholm,Apartment,2,1,23000,No,Yes,125000,Donholm,Any,2,0,Any
