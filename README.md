@@ -100,6 +100,8 @@ Results are averaged over 15 runs of 5-fold cross-validation:
 | Logistic Regression | 0.78 | 0.59 | 0.86 | 0.70 |
 | Random Forest | 0.88 | 0.76 | 0.85 | 0.80 |
 
+![Cross-validated metrics for the three models](outputs/visualisations/model_comparison_cv.png)
+
 On a separate hold-out set of 367 records, the Random Forest scored almost the same (accuracy 0.87, F1 0.80).
 
 What the numbers mean for a renter:
