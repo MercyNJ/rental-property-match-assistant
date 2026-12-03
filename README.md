@@ -153,6 +153,12 @@ python -m pytest -q
 
 To regenerate the dataset and retrain the model, run `python -m src.generate_data` and then `python -m src.train`.
 
+## What I Learned
+
+- **Accuracy can be misleading.** My baseline scored 71% accuracy without ever predicting a single suitable property, because most records are unsuitable. Precision, recall and F1 told me far more.
+- **How you split the data matters.** Because the same property appears in several records, I had to split by property rather than by row. Otherwise the model would be tested on homes it had already seen, and the scores would look better than they really are.
+- **Synthetic data has limits.** Generating my own data let me build and test the whole pipeline, but it can only show that the system works. Whether the recommendations actually help people would need real listings and real renter feedback.
+
 ## Limitations
 
 - **Synthetic data.** The listings, prices and labels are generated, so the results only show that the pipeline works. To know whether the recommendations actually help people, I would need real listings and real renter feedback, such as which properties people viewed, shortlisted or rented.
